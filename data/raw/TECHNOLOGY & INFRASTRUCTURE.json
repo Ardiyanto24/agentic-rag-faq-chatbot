@@ -1,0 +1,338 @@
+[
+  {
+    "id": "E1_001",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Tech stack apa saja yang digunakan CodeCraft Indonesia?",
+    "answer": "CodeCraft Indonesia menggunakan teknologi terkini yang disesuaikan dengan kebutuhan industri. Untuk Mobile, kami ahli dalam iOS/Android Native, React Native, dan Flutter[cite: 9]. [cite_start]Di sisi Web, kami membangun Progressive Web Apps (PWA) dan Enterprise applications[cite: 13]. [cite_start]Khusus untuk AI, kami menggunakan framework terdepan seperti TensorFlow, PyTorch, dan Langchain, serta Vector Database seperti Pinecone dan ChromaDB untuk solusi cerdas[cite: 61].",
+    "tags": [
+      "teknologi yang digunakan",
+      "bahasa pemrograman",
+      "tech stack",
+      "tools development",
+      "framework"
+    ]
+  },
+  {
+    "id": "E1_002",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Mengapa memilih React Native dibanding native development?",
+    "answer": "Kami merekomendasikan React Native untuk klien yang membutuhkan efisiensi waktu dan biaya tanpa mengorbankan performa. [cite_start]Sebagai bagian dari layanan 'Cross-platform development' kami, React Native memungkinkan kami membangun satu basis kode untuk iOS dan Android sekaligus, yang sangat efektif untuk mempercepat time-to-market aplikasi Anda[cite: 9].",
+    "tags": [
+      "kelebihan react native",
+      "alasan react native",
+      "cross platform",
+      "efisiensi coding",
+      "hybrid app"
+    ]
+  },
+  {
+    "id": "E1_003",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Mengapa memilih Flutter untuk mobile development?",
+    "answer": "Flutter adalah pilihan utama kami ketika Anda membutuhkan tampilan UI yang presisi dan performa grafis tinggi yang konsisten di semua perangkat. [cite_start]Sesuai tagline kami 'Crafting Digital Solutions with Precision', Flutter memungkinkan kami mengontrol setiap piksel di layar, memberikan pengalaman pengguna (UX) yang luar biasa dan identik di Android maupun iOS[cite: 2, 6, 9].",
+    "tags": [
+      "kelebihan flutter",
+      "kenapa flutter",
+      "google flutter",
+      "ui presisi",
+      "performa aplikasi"
+    ]
+  },
+  {
+    "id": "E1_004",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Framework web apa yang paling sering digunakan CodeCraft?",
+    "answer": "Untuk 'Enterprise web applications' dan 'E-commerce platforms', kami sering menggunakan framework modern seperti React.js, Next.js, atau Vue.js untuk frontend, didukung oleh Node.js atau Python di backend. [cite_start]Kombinasi ini memungkinkan kami membangun Progressive Web Apps (PWA) yang cepat, responsif, dan mudah dikembangkan[cite: 13, 14].",
+    "tags": [
+      "framework website",
+      "react js",
+      "next js",
+      "teknologi web",
+      "pwa"
+    ]
+  },
+  {
+    "id": "E1_005",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Backend technology apa yang direkomendasi untuk aplikasi saya?",
+    "answer": "Rekomendasi kami bergantung pada kebutuhan spesifik proyek Anda. [cite_start]Untuk aplikasi yang membutuhkan pemrosesan AI/ML yang berat, kami menggunakan Python (dengan framework seperti FastAPI/Django) karena integrasinya yang kuat dengan library AI kami seperti PyTorch[cite: 61]. Untuk aplikasi dengan konkurensi tinggi, kami mungkin menyarankan Node.js atau Go.",
+    "tags": [
+      "backend",
+      "server side",
+      "python",
+      "nodejs",
+      "rekomendasi teknologi"
+    ]
+  },
+  {
+    "id": "E1_006",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Database apa yang terbaik untuk jenis aplikasi tertentu?",
+    "answer": "Kami memilih database berdasarkan struktur data Anda. Kami menggunakan PostgreSQL atau MySQL untuk data relasional transaksional. [cite_start]Namun, untuk fitur AI canggih seperti 'Semantic search engines' atau RAG, kami mengimplementasikan Vector Databases seperti Pinecone, Weaviate, atau ChromaDB untuk menyimpan embedding data secara efisien[cite: 61, 65].",
+    "tags": [
+      "database",
+      "sql nosql",
+      "vector database",
+      "penyimpanan data",
+      "dbms"
+    ]
+  },
+  {
+    "id": "E1_007",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Apakah CodeCraft support microservices architecture?",
+    "answer": "Ya, kami sangat mendukung arsitektur microservices, terutama untuk klien Enterprise yang membutuhkan skalabilitas tinggi. [cite_start]Dengan tim 'Cloud Solutions & DevOps' kami, kami merancang layanan yang terpecah menjadi modul-modul independen yang berjalan di container, memudahkan maintenance dan scaling jangka panjang[cite: 49, 51].",
+    "tags": [
+      "microservices",
+      "arsitektur sistem",
+      "skalabilitas",
+      "containerization",
+      "docker kubernetes"
+    ]
+  },
+  {
+    "id": "E1_008",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Apa itu serverless architecture dan kapan cocok digunakan?",
+    "answer": "Serverless memungkinkan Anda menjalankan kode tanpa memusingkan manajemen server. Ini sangat cocok untuk tugas-tugas event-driven atau aplikasi dengan traffic yang fluktuatif. [cite_start]Kami sering merekomendasikan ini sebagai bagian dari strategi 'Cloud cost optimization' untuk mengurangi biaya idle server yang tidak perlu[cite: 53].",
+    "tags": [
+      "serverless",
+      "aws lambda",
+      "tanpa server",
+      "hemat biaya",
+      "arsitektur cloud"
+    ]
+  },
+  {
+    "id": "E1_009",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Apakah CodeCraft selalu mengikuti tech stack terbaru?",
+    "answer": "Inovasi adalah DNA kami. Kami memiliki tim khusus yang terdiri dari 10+ AI/ML Engineers yang terus mengeksplorasi teknologi mutakhir seperti 'Generative AI Applications' dan LLM APIs (GPT-4, Claude, Gemini). [cite_start]Kami memastikan solusi yang Anda terima dibangun di atas fondasi teknologi yang relevan untuk masa depan[cite: 31, 61, 73].",
+    "tags": [
+      "teknologi terbaru",
+      "update teknologi",
+      "modern stack",
+      "inovasi",
+      "bleeding edge"
+    ]
+  },
+  {
+    "id": "E1_010",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Tech Stack",
+    "question": "Bagaimana jika saya ingin menggunakan tech stack tertentu?",
+    "answer": "Kami sangat fleksibel. Layanan 'Technology stack recommendation' kami bersifat konsultatif. [cite_start]Jika tim internal Anda sudah familiar dengan stack tertentu, kami akan beradaptasi atau memberikan saran objektif jika ada alternatif yang lebih baik untuk mencapai tujuan bisnis Anda[cite: 57].",
+    "tags": [
+      "request teknologi",
+      "fleksibilitas",
+      "custom stack",
+      "permintaan klien",
+      "adaptasi tools"
+    ]
+  },
+  {
+    "id": "E2_001",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Security & Compliance",
+    "question": "Bagaimana CodeCraft memastikan security aplikasi yang dibangun?",
+    "answer": "Keamanan adalah prioritas sejak baris kode pertama. Kami menerapkan praktik 'Secure Coding' dan melakukan 'Technical audit & code review' secara berkala. [cite_start]Selain itu, tim DevOps kami memastikan infrastruktur cloud (AWS/GCP/Azure) dikonfigurasi dengan standar keamanan tertinggi untuk melindungi data Anda[cite: 51, 57].",
+    "tags": [
+      "keamanan aplikasi",
+      "security",
+      "proteksi data",
+      "aman",
+      "cyber security"
+    ]
+  },
+  {
+    "id": "E2_002",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Security & Compliance",
+    "question": "Apakah CodeCraft mengikuti OWASP security standards?",
+    "answer": "Ya, kami menjadikan OWASP Top 10 sebagai acuan standar dalam pengembangan 'Web Application Development' kami. [cite_start]Ini memitigasi risiko umum seperti SQL Injection atau XSS, memastikan aplikasi enterprise dan platform e-commerce yang kami bangun aman dari serangan siber[cite: 13, 14].",
+    "tags": [
+      "owasp",
+      "standar keamanan",
+      "anti hack",
+      "web security",
+      "protokol keamanan"
+    ]
+  },
+  {
+    "id": "E2_003",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Security & Compliance",
+    "question": "Apakah CodeCraft support compliance seperti GDPR atau ISO 27001?",
+    "answer": "Tentu. Mengingat klien kami berasal dari industri sensitif seperti 'Fintech' dan 'Healthcare', kami terbiasa membangun sistem yang mematuhi regulasi ketat. [cite_start]Kami juga menyediakan layanan 'AI ethics & governance' untuk memastikan penggunaan data dalam model AI mematuhi standar privasi global[cite: 48, 82].",
+    "tags": [
+      "kepatuhan",
+      "gdpr",
+      "iso",
+      "regulasi data",
+      "compliance"
+    ]
+  },
+  {
+    "id": "E2_004",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Security & Compliance",
+    "question": "Bagaimana cara handle data privacy dan enkripsi?",
+    "answer": "Kami menerapkan enkripsi data baik saat transit (in-transit) maupun saat disimpan (at-rest). [cite_start]Dalam proyek AI, kami sangat serius mengenai 'Data strategy & preparation', memastikan data sensitif dianonymize sebelum digunakan untuk training model, menjaga privasi user Anda tetap terjaga[cite: 47].",
+    "tags": [
+      "privasi data",
+      "enkripsi",
+      "data protection",
+      "kerahasiaan",
+      "encryption"
+    ]
+  },
+  {
+    "id": "E2_005",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Security & Compliance",
+    "question": "Apakah ada penetration testing untuk security audit?",
+    "answer": "Ya, sebagai bagian dari layanan 'Technical audit', kami dapat melakukan atau memfasilitasi penetration testing. [cite_start]Ini penting untuk mengidentifikasi celah keamanan sebelum aplikasi dirilis ke publik, memberikan ketenangan pikiran bagi Anda dan stakeholder[cite: 57].",
+    "tags": [
+      "pentest",
+      "uji keamanan",
+      "hacking test",
+      "security audit",
+      "vulnerability test"
+    ]
+  },
+  {
+    "id": "E2_006",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Security & Compliance",
+    "question": "Bagaimana implementasi authentication dan authorization?",
+    "answer": "Kami mengimplementasikan standar industri seperti OAuth2 dan OIDC. [cite_start]Kami memastikan manajemen akses yang ketat (Role-Based Access Control) pada 'Custom web portals & dashboards' yang kami bangun, sehingga user hanya bisa mengakses data yang relevan dengan hak akses mereka[cite: 15].",
+    "tags": [
+      "login system",
+      "otentikasi",
+      "hak akses",
+      "oauth",
+      "security access"
+    ]
+  },
+  {
+    "id": "E2_007",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Security & Compliance",
+    "question": "Apakah source code di-audit untuk vulnerability?",
+    "answer": "Pasti. Layanan 'Technical audit & code review' adalah salah satu pilar layanan kami. [cite_start]Senior engineer kami memeriksa kualitas dan keamanan kode untuk mencegah kerentanan yang bisa dieksploitasi di kemudian hari, memastikan 'Precision' dalam setiap deliverables kami[cite: 2, 57].",
+    "tags": [
+      "audit kode",
+      "code review",
+      "cek bug",
+      "kualitas kode",
+      "vulnerability scan"
+    ]
+  },
+  {
+    "id": "E2_008",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Security & Compliance",
+    "question": "Bagaimana cara handle security incident jika terjadi breach?",
+    "answer": "Tim 'DevOps Engineers' kami dilengkapi dengan prosedur incident response yang tanggap. [cite_start]Dengan sistem 'Monitoring & performance optimization' yang aktif 24/7, kami dapat mendeteksi anomali dengan cepat, mengisolasi ancaman, dan melakukan pemulihan sistem untuk meminimalisir dampak bisnis[cite: 53, 75].",
+    "tags": [
+      "insiden keamanan",
+      "penanganan peretasan",
+      "data breach",
+      "respon cepat",
+      "pemulihan sistem"
+    ]
+  },
+  {
+    "id": "E3_001",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Scalability & Performance",
+    "question": "Bagaimana CodeCraft memastikan aplikasi bisa scale dengan baik?",
+    "answer": "Kami mendesain arsitektur aplikasi dengan pola pikir 'Cloud-native'. [cite_start]Melalui layanan 'Cloud migration' dan 'Infrastructure automation', kami memastikan aplikasi Anda dapat memanfaatkan fitur auto-scaling dari AWS, Google Cloud, atau Azure, sehingga sumber daya server akan menyesuaikan otomatis dengan beban pengguna[cite: 51].",
+    "tags": [
+      "scaling",
+      "skalabilitas",
+      "auto scaling",
+      "aplikasi besar",
+      "pertumbuhan user"
+    ]
+  },
+  {
+    "id": "E3_002",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Scalability & Performance",
+    "question": "Berapa jumlah concurrent user yang bisa di-handle aplikasi?",
+    "answer": "Secara teknis, tidak ada batasan. Kami telah melayani klien Enterprise dan E-commerce yang memiliki traffic masif. [cite_start]Dengan arsitektur yang tepat dan 'Monitoring & performance optimization', kami dapat merancang sistem yang mampu menangani ribuan hingga jutaan pengguna secara bersamaan[cite: 53, 82].",
+    "tags": [
+      "jumlah user",
+      "kapasitas aplikasi",
+      "traffic tinggi",
+      "concurrent users",
+      "daya tampung"
+    ]
+  },
+  {
+    "id": "E3_003",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Scalability & Performance",
+    "question": "Apa itu load balancing dan apakah diperlukan untuk aplikasi saya?",
+    "answer": "Load balancing adalah teknik membagi beban trafik ke beberapa server agar tidak ada satu server yang kelebihan beban. [cite_start]Ini adalah standar dalam 'Cloud Solutions' kami untuk menjamin uptime dan ketersediaan aplikasi, terutama jika aplikasi Anda bersifat kritis bagi bisnis[cite: 49].",
+    "tags": [
+      "load balancer",
+      "pembagian beban",
+      "kestabilan server",
+      "high availability",
+      "infrastruktur"
+    ]
+  },
+  {
+    "id": "E3_004",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Scalability & Performance",
+    "question": "Bagaimana cara optimasi performance aplikasi?",
+    "answer": "Kami melakukan optimasi dari berbagai sisi: mulai dari efisiensi kode, optimasi query database, hingga 'Mobile app modernization & optimization'. [cite_start]Kami juga menerapkan caching strategy dan CDN untuk mempercepat loading time bagi pengguna di berbagai lokasi[cite: 10, 53].",
+    "tags": [
+      "aplikasi cepat",
+      "optimasi",
+      "speed up",
+      "loading cepat",
+      "performa"
+    ]
+  },
+  {
+    "id": "E3_005",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Scalability & Performance",
+    "question": "Apakah ada load testing sebelum aplikasi di-launch?",
+    "answer": "Wajib. Sebelum aplikasi dirilis, tim QA kami melakukan stress testing dan load testing untuk mensimulasikan lonjakan pengguna. [cite_start]Ini memastikan aplikasi tidak akan down saat hari peluncuran atau saat periode promosi besar, menjamin 'Continuous improvement' kualitas produk[cite: 11, 76].",
+    "tags": [
+      "stress test",
+      "uji beban",
+      "simulasi user",
+      "persiapan rilis",
+      "qa testing"
+    ]
+  },
+  {
+    "id": "E3_006",
+    "category": "Technology & Infrastructure",
+    "sub_category": "Scalability & Performance",
+    "question": "Bagaimana sistem monitoring performance di production environment?",
+    "answer": "Kami tidak membiarkan aplikasi berjalan tanpa pengawasan. Kami mengimplementasikan 'Monitoring & performance optimization' menggunakan tools canggih. [cite_start]Khusus untuk model AI, kami menggunakan tools seperti MLflow atau Weights & Biases untuk memantau performa model secara real-time di production[cite: 53, 61].",
+    "tags": [
+      "monitoring",
+      "pantau server",
+      "realtime monitoring",
+      "dashboard performa",
+      "pemantauan"
+    ]
+  }
+]

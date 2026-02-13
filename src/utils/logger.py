@@ -8,9 +8,9 @@ def get_logger(name: str = "agentic_rag") -> logging.Logger:
     if logger.handlers:
         return logger
 
-    logger.setLevel(logging.INFO)
+    logger.setLevel(logging.ERROR)
     ch = logging.StreamHandler()
-    ch.setLevel(logging.INFO)
+    ch.setLevel(logging.ERROR)
     fmt = logging.Formatter("[%(levelname)s] %(asctime)s - %(name)s - %(message)s")
     ch.setFormatter(fmt)
     logger.addHandler(ch)

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "G1_001",
+    "category": "Administration & Legal",
+    "sub_category": "Documentation & Contracts",
+    "question": "Dokumen apa saja yang dibutuhkan untuk memulai project?",
+    "answer": "Untuk memulai kolaborasi dengan CodeCraft, idealnya kami memerlukan dokumen FSD (Functional Specification Document) atau PRD (Product Requirement Document) yang jelas. Namun, jika Anda belum memilikinya, jangan khawatir. Tim 'Digital Consulting & Strategy' kami siap membantu Anda menyusun 'Digital Transformation Roadmap' dan dokumen teknis melalui fase Discovery agar visi produk Anda dapat dieksekusi dengan presisi.",
+    "tags": [
+      "persyaratan dokumen",
+      "FSD PRD",
+      "syarat mulai project",
+      "project requirement",
+      "dokumen teknis"
+    ]
+  },
+  {
+    "id": "G1_002",
+    "category": "Administration & Legal",
+    "sub_category": "Documentation & Contracts",
+    "question": "Apakah ada kontrak tertulis resmi untuk setiap project?",
+    "answer": "Tentu saja. Sebagai perusahaan yang telah menangani 150+ klien termasuk sektor Fintech dan Pemerintahan, legalitas adalah fondasi kerjasama kami. Setiap proyek dilindungi oleh Perjanjian Kerjasama (PKS) atau Master Services Agreement (MSA) yang sah secara hukum untuk melindungi hak dan kewajiban kedua belah pihak.",
+    "tags": [
+      "kontrak kerja",
+      "legalitas",
+      "PKS",
+      "MOU",
+      "perjanjian resmi"
+    ]
+  },
+  {
+    "id": "G1_003",
+    "category": "Administration & Legal",
+    "sub_category": "Documentation & Contracts",
+    "question": "Apa saja yang tercantum dalam kontrak project?",
+    "answer": "Kontrak kami sangat komprehensif dan transparan. Di dalamnya tercantum detail Scope of Work (SOW), Timeline pengerjaan, Skema Pembayaran (Payment Terms), Hak Kekayaan Intelektual (IP Rights), Garansi, serta SLA (Service Level Agreement). Kami memastikan tidak ada 'hidden terms' yang merugikan klien di kemudian hari.",
+    "tags": [
+      "isi kontrak",
+      "pasal perjanjian",
+      "SOW",
+      "terms and conditions",
+      "ruang lingkup"
+    ]
+  },
+  {
+    "id": "G1_004",
+    "category": "Administration & Legal",
+    "sub_category": "Documentation & Contracts",
+    "question": "Berapa lama kontrak biasanya berlaku?",
+    "answer": "Durasi kontrak menyesuaikan dengan jenis layanan yang Anda ambil. Untuk 'Project-based development', kontrak berlaku hingga masa garansi selesai (biasanya 3 bulan setelah handover). Sedangkan untuk layanan 'Maintenance' atau 'Dedicated Team', kontrak biasanya diperbarui setiap 6 bulan atau 1 tahun sekali (Annually Renewable).",
+    "tags": [
+      "durasi kontrak",
+      "masa berlaku",
+      "contract period",
+      "perpanjangan kontrak",
+      "termin kerjasama"
+    ]
+  },
+  {
+    "id": "G1_005",
+    "category": "Administration & Legal",
+    "sub_category": "Documentation & Contracts",
+    "question": "Apakah bisa terminate atau membatalkan kontrak di tengah jalan?",
+    "answer": "Bisa, klausul terminasi diatur dalam kontrak dengan 'Notice Period' (biasanya 30 hari). Jika pembatalan terjadi, Anda hanya perlu membayar progres pekerjaan yang telah diselesaikan oleh tim kami hingga tanggal terminasi. CodeCraft menjunjung tinggi fairness; kami akan menyerahkan semua aset yang sudah dikerjakan sejauh pembayaran telah dipenuhi.",
+    "tags": [
+      "pembatalan kontrak",
+      "terminasi",
+      "contract termination",
+      "batal project",
+      "notice period"
+    ]
+  },
+  {
+    "id": "G1_006",
+    "category": "Administration & Legal",
+    "sub_category": "Documentation & Contracts",
+    "question": "Apa konsekuensi jika salah satu pihak breach contract?",
+    "answer": "Jika terjadi wanprestasi (breach of contract), prosedur standar kami adalah memberikan surat peringatan dan masa perbaikan (remedy period) terlebih dahulu. Jika tidak ada penyelesaian, maka pihak yang dirugikan berhak melakukan terminasi sepihak dan menuntut ganti rugi sesuai klausul penalti yang disepakati. Namun, kami selalu mengutamakan diskusi (musyawarah) untuk mencari 'win-win solution'.",
+    "tags": [
+      "pelanggaran kontrak",
+      "wanprestasi",
+      "sanksi hukum",
+      "breach of contract",
+      "penalti"
+    ]
+  },
+  {
+    "id": "G1_007",
+    "category": "Administration & Legal",
+    "sub_category": "Documentation & Contracts",
+    "question": "Apakah ada NDA (Non-Disclosure Agreement) untuk kerahasiaan?",
+    "answer": "Ya, NDA adalah prosedur wajib di CodeCraft, terutama mengingat banyak klien kami berasal dari industri sensitif data seperti Healthcare dan Fintech. Kami bersedia menandatangani NDA bahkan sebelum Anda membagikan detail ide proyek atau data sensitif perusahaan Anda di tahap konsultasi awal.",
+    "tags": [
+      "NDA",
+      "kerahasiaan data",
+      "non disclosure agreement",
+      "privasi project",
+      "keamanan informasi"
+    ]
+  },
+  {
+    "id": "G1_008",
+    "category": "Administration & Legal",
+    "sub_category": "Documentation & Contracts",
+    "question": "Apakah NDA berlaku dua arah atau mutual NDA?",
+    "answer": "Umumnya kami menerapkan Mutual NDA. Ini melindungi data bisnis Anda, sekaligus melindungi metodologi proprietary, 'CodeCraft framework', dan strategi teknis yang kami paparkan kepada Anda. Ini menciptakan landasan kepercayaan yang setara antara CodeCraft dan mitra bisnis kami.",
+    "tags": [
+      "mutual NDA",
+      "perjanjian dua arah",
+      "saling menjaga rahasia",
+      "legal protection",
+      "kerahasiaan bersama"
+    ]
+  },
+  {
+    "id": "G2_001",
+    "category": "Administration & Legal",
+    "sub_category": "Intellectual Property",
+    "question": "Siapa yang memiliki IP (Intellectual Property) hasil development?",
+    "answer": "Di CodeCraft Indonesia, kami menerapkan kebijakan 'Work for Hire'. Artinya, setelah proyek selesai dan pelunasan pembayaran dilakukan 100%, seluruh Hak Kekayaan Intelektual (IP) atas aplikasi custom yang kami bangun akan menjadi milik Anda sepenuhnya. Kami tidak akan mengklaim kepemilikan atas produk bisnis Anda.",
+    "tags": [
+      "kepemilikan IP",
+      "hak cipta",
+      "intellectual property",
+      "work for hire",
+      "hak milik aplikasi"
+    ]
+  },
+  {
+    "id": "G2_002",
+    "category": "Administration & Legal",
+    "sub_category": "Intellectual Property",
+    "question": "Apakah source code menjadi milik klien sepenuhnya?",
+    "answer": "Ya, absolut. Berbeda dengan sistem SaaS (Software as a Service) yang hanya menyewakan lisensi, kami adalah Software House. Kami akan menyerahkan 'Full Source Code', dokumentasi teknis, dan aset desain kepada Anda saat handover. Anda bebas memodifikasi atau mengembangkan kode tersebut di masa depan tanpa ketergantungan pada kami.",
+    "tags": [
+      "source code",
+      "akses kodingan",
+      "handover code",
+      "repository access",
+      "full ownership"
+    ]
+  },
+  {
+    "id": "G2_003",
+    "category": "Administration & Legal",
+    "sub_category": "Intellectual Property",
+    "question": "Apakah CodeCraft bisa reuse code untuk klien lain?",
+    "answer": "Kami sangat menghormati keunikan bisnis Anda. Logika bisnis, desain UI/UX, dan algoritma spesifik yang dibuat untuk Anda tidak akan kami gunakan ulang untuk klien lain. Namun, untuk komponen generik (seperti modul login standar atau library helper internal CodeCraft) yang mempercepat development, kami memegang hak lisensi non-eksklusif untuk menggunakannya kembali demi efisiensi.",
+    "tags": [
+      "kode ulang",
+      "reuse policy",
+      "duplikasi kode",
+      "eksklusivitas",
+      "kode unik"
+    ]
+  },
+  {
+    "id": "G2_004",
+    "category": "Administration & Legal",
+    "sub_category": "Intellectual Property",
+    "question": "Bagaimana dengan third-party libraries dan open source components?",
+    "answer": "Kami menggunakan pendekatan transparan dalam penggunaan Open Source Software (OSS). Tim engineer kami hanya menggunakan library dengan lisensi yang aman untuk komersial (seperti MIT atau Apache License). Daftar semua library pihak ketiga akan kami lampirkan dalam dokumen teknis akhir untuk memastikan Anda bebas dari isu lisensi di masa depan.",
+    "tags": [
+      "lisensi open source",
+      "library pihak ketiga",
+      "MIT license",
+      "compliance",
+      "legalitas software"
+    ]
+  },
+  {
+    "id": "G2_005",
+    "category": "Administration & Legal",
+    "sub_category": "Intellectual Property",
+    "question": "Apakah ada IP transfer agreement atau dokumen penyerahan hak?",
+    "answer": "Ada. Dokumen ini biasanya tertuang dalam Berita Acara Serah Terima (BAST) Final. Dokumen tersebut secara eksplisit menyatakan pemindahan hak cipta ekonomi dari CodeCraft Indonesia kepada perusahaan Anda, yang bisa Anda gunakan sebagai dasar pencatatan aset tak berwujud (intangible asset) perusahaan.",
+    "tags": [
+      "transfer hak cipta",
+      "BAST",
+      "dokumen serah terima",
+      "aset digital",
+      "legal transfer"
+    ]
+  },
+  {
+    "id": "G2_006",
+    "category": "Administration & Legal",
+    "sub_category": "Intellectual Property",
+    "question": "Apa yang terjadi dengan IP jika project dibatalkan di tengah jalan?",
+    "answer": "Jika proyek batal di tengah jalan, hak IP atas pekerjaan yang sudah dibayarkan akan diserahkan kepada Anda. Misalnya, jika Anda baru menyelesaikan Tahap 1 (Design Phase), maka aset desain menjadi milik Anda, namun kode program (Tahap 2) yang belum dibayar tetap menjadi milik CodeCraft. Ini memastikan keadilan bagi kedua belah pihak.",
+    "tags": [
+      "IP saat batal",
+      "hak cipta terminasi",
+      "kepemilikan parsial",
+      "cancelled project",
+      "aset tertahan"
+    ]
+  },
+  {
+    "id": "G3_001",
+    "category": "Administration & Legal",
+    "sub_category": "Finance & Legal",
+    "question": "Bagaimana sistem invoice dan billing di CodeCraft?",
+    "answer": "Sistem billing kami umumnya berbasis Milestone (Termin). Contoh standar: 30% Down Payment (DP) saat kick-off, 40% saat progress development (Alpha/Beta), dan 30% saat UAT/Handover. Invoice akan dikirimkan secara digital oleh tim Finance kami segera setelah milestone disetujui dalam Berita Acara.",
+    "tags": [
+      "sistem pembayaran",
+      "termin pembayaran",
+      "DP project",
+      "invoice billing",
+      "milestone payment"
+    ]
+  },
+  {
+    "id": "G3_002",
+    "category": "Administration & Legal",
+    "sub_category": "Finance & Legal",
+    "question": "Apakah invoice sudah termasuk pajak PPN?",
+    "answer": "Sebagai perusahaan yang taat hukum dan terdaftar sebagai Pengusaha Kena Pajak (PKP), seluruh penawaran harga kami belum termasuk PPN 11%. PPN akan ditambahkan pada nilai akhir invoice, dan kami akan menerbitkan Faktur Pajak resmi yang dapat Anda gunakan sebagai kredit pajak masukan perusahaan Anda.",
+    "tags": [
+      "PPN",
+      "pajak software",
+      "faktur pajak",
+      "biaya tambahan",
+      "tax compliance"
+    ]
+  },
+  {
+    "id": "G3_003",
+    "category": "Administration & Legal",
+    "sub_category": "Finance & Legal",
+    "question": "Dokumen apa yang diberikan untuk keperluan pelaporan pajak?",
+    "answer": "Kelengkapan administrasi adalah bagian dari profesionalisme kami. Anda akan menerima Invoice resmi, Kuitansi, Faktur Pajak elektronik (e-Faktur), dan salinan NPWP/SPPKP CodeCraft Indonesia jika diperlukan oleh tim finance/tax Anda untuk proses withholding tax (PPh 23).",
+    "tags": [
+      "dokumen pajak",
+      "e-faktur",
+      "bukti potong",
+      "PPh 23",
+      "kelengkapan administrasi"
+    ]
+  },
+  {
+    "id": "G3_004",
+    "category": "Administration & Legal",
+    "sub_category": "Finance & Legal",
+    "question": "Apakah CodeCraft memiliki asuransi untuk project?",
+    "answer": "Untuk proyek skala Enterprise atau High-Risk, kami memiliki cakupan 'Professional Indemnity Insurance' yang melindungi dari risiko kesalahan teknis. Namun, untuk proyek standar, jaminan kami berpusat pada Warranty Period dan kontrak hukum yang kuat. Keamanan dan mitigasi risiko adalah prioritas dalam setiap baris kode yang kami tulis.",
+    "tags": [
+      "asuransi proyek",
+      "professional indemnity",
+      "risk coverage",
+      "jaminan kerugian",
+      "security assurance"
+    ]
+  },
+  {
+    "id": "G3_005",
+    "category": "Administration & Legal",
+    "sub_category": "Finance & Legal",
+    "question": "Bagaimana dispute resolution jika terjadi masalah atau sengketa?",
+    "answer": "Kami selalu mengedepankan asas musyawarah untuk mufakat. Jika terjadi perselisihan, langkah pertama adalah mediasi di tingkat manajemen eksekutif. Jika tidak tercapai kesepakatan, sesuai kontrak standar kami, penyelesaian sengketa akan dilakukan melalui BANI (Badan Arbitrase Nasional Indonesia) atau Pengadilan Negeri Jakarta Selatan, tergantung preferensi yang disepakati di awal kontrak.",
+    "tags": [
+      "sengketa",
+      "dispute resolution",
+      "arbitrase",
+      "penyelesaian masalah",
+      "hukum perjanjian"
+    ]
+  },
+  {
+    "id": "G3_006",
+    "category": "Administration & Legal",
+    "sub_category": "Finance & Legal",
+    "question": "Apakah bisa menggunakan escrow untuk pembayaran project?",
+    "answer": "Kami sangat fleksibel. Untuk klien internasional atau proyek dengan nilai sangat besar di mana kepercayaan perlu dibangun bertahap, kami terbuka untuk menggunakan layanan Escrow Account terpercaya. Biaya layanan escrow akan ditanggung oleh klien atau dibagi dua sesuai kesepakatan negosiasi.",
+    "tags": [
+      "rekening bersama",
+      "escrow service",
+      "keamanan pembayaran",
+      "transaksi aman",
+      "opsi bayar"
+    ]
+  }
+]

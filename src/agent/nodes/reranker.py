@@ -1,16 +1,17 @@
 from __future__ import annotations
 
 import time
-from typing import Dict, List, Tuple
+from typing import Dict, List
 
 from src.agent.state import AgentState
-from src.llm.groq_client import GroqClient
 from src.llm import prompts, parsers
+from src.llm.groq_client import GroqAPIError
+from src.llm.parsers import ParseError
 from src.retrieval.vector_search import RetrievedDoc
 
 
 class RerankerNode:
-    def __init__(self, llm: GroqClient, top_k_in: int = 10, threshold: float = 6.0, top_k_out: int = 3):
+    def __init__(self, llm, top_k_in: int = 10, threshold: float = 6.0, top_k_out: int = 3):
         self.llm = llm
         self.top_k_in = top_k_in
         self.threshold = threshold
@@ -19,20 +20,36 @@ class RerankerNode:
     def __call__(self, state: AgentState) -> AgentState:
         t0 = time.perf_counter()
 
-        cand = state.retrieved_docs[: self.top_k_in]
+        cand = (state.retrieved_docs or [])[: self.top_k_in]
+        if not cand:
+            state.reranked_docs = []
+            state.metrics["node_c_reranker_note"] = "no_candidates"
+            state.metrics["node_c_reranker_sec"] = time.perf_counter() - t0
+            state.metrics["node_c_reranked_n"] = 0.0
+            return state
+
         docs_payload = [{"doc_id": d.doc_id, "text": d.text} for d in cand]
 
-        resp = self.llm.chat(
-            messages=[
-                {"role": "system", "content": prompts.SYSTEM_RERANKER},
-                {"role": "user", "content": prompts.reranker_user_prompt(state.question, docs_payload)},
-            ],
-            temperature=0.0,
-            max_tokens=256,
-        )
+        try:
+            resp = self.llm.chat(
+                messages=[
+                    {"role": "system", "content": prompts.SYSTEM_RERANKER},
+                    {"role": "user", "content": prompts.reranker_user_prompt(state.question, docs_payload)},
+                ],
+                temperature=0.0,
+                max_tokens=256,
+            )
+            scores = parsers.parse_rerank_scores(resp.content)
+            score_map: Dict[str, float] = {doc_id: float(s) for doc_id, s in scores}
 
-        scores = parsers.parse_rerank_scores(resp.content)
-        score_map: Dict[str, float] = {doc_id: s for doc_id, s in scores}
+        except (ParseError, GroqAPIError, Exception) as e:
+            # FAIL-SAFE: jangan crash, anggap rerank gagal
+            state.reranked_docs = []
+            state.metrics["node_c_reranker_error"] = type(e).__name__
+            state.metrics["node_c_reranker_note"] = "rerank_failed_fallback_empty"
+            state.metrics["node_c_reranker_sec"] = time.perf_counter() - t0
+            state.metrics["node_c_reranked_n"] = 0.0
+            return state
 
         reranked: List[RetrievedDoc] = []
         for d in cand:

@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "B1_001",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Layanan mobile application development apa saja yang ditawarkan CodeCraft?",
+    "answer": "CodeCraft menawarkan solusi pengembangan aplikasi mobile end-to-end yang mencakup pengembangan aplikasi native untuk iOS dan Android, serta solusi cross-platform menggunakan framework modern seperti React Native dan Flutter[cite: 9, 10]. [cite_start]Keunggulan kami terletak pada kemampuan 'Mobile app modernization' dan integrasi fitur AI/Machine Learning ke dalam aplikasi mobile Anda[cite: 11], memastikan produk Anda tidak hanya fungsional tetapi juga cerdas.",
+    "tags": [
+      "layanan mobile",
+      "jasa pembuatan aplikasi",
+      "mobile app dev",
+      "jenis layanan",
+      "android ios"
+    ]
+  },
+  {
+    "id": "B1_002",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Apakah CodeCraft bisa develop aplikasi iOS native?",
+    "answer": "Ya, tim kami memiliki kapabilitas mendalam dalam pengembangan aplikasi iOS native[cite: 9]. Kami menggunakan bahasa pemrograman Swift untuk memastikan performa maksimal, keamanan tinggi, dan akses penuh ke fitur-fitur hardware Apple terkini. Ini cocok untuk klien yang membutuhkan pengalaman pengguna premium di ekosistem Apple.",
+    "tags": [
+      "aplikasi ios",
+      "bikin aplikasi iphone",
+      "swift development",
+      "ios native",
+      "apple developer"
+    ]
+  },
+  {
+    "id": "B1_003",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Apakah CodeCraft bisa develop aplikasi Android native?",
+    "answer": "Tentu saja. [cite_start]Kami menyediakan layanan pengembangan aplikasi Android native [cite: 9] menggunakan Kotlin atau Java. Pendekatan native ini kami rekomendasikan untuk aplikasi yang membutuhkan performa grafis tinggi atau akses intensif ke hardware perangkat Android yang beragam.",
+    "tags": [
+      "aplikasi android",
+      "bikin aplikasi android",
+      "kotlin development",
+      "android native",
+      "play store"
+    ]
+  },
+  {
+    "id": "B1_004",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Apa perbedaan antara native development vs cross-platform development?",
+    "answer": "Native development (iOS/Android terpisah) menawarkan performa dan akses hardware terbaik, namun membutuhkan dua basis kode berbeda. [cite_start]Sementara itu, cross-platform development (React Native/Flutter) memungkinkan kami membangun satu basis kode untuk kedua platform[cite: 10], yang mempercepat waktu pengembangan dan efisiensi biaya. Kami akan membantu Anda memilih pendekatan terbaik sesuai kebutuhan bisnis Anda.",
+    "tags": [
+      "native vs hybrid",
+      "perbedaan teknologi",
+      "cross platform",
+      "pilih mana",
+      "perbandingan dev"
+    ]
+  },
+  {
+    "id": "B1_005",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Kapan sebaiknya memilih React Native untuk mobile app?",
+    "answer": "React Native adalah pilihan tepat jika Anda menginginkan pengembangan cepat (rapid development) dengan nuansa yang hampir menyerupai native. [cite_start]CodeCraft menggunakan React Native [cite: 10] untuk proyek yang membutuhkan update cepat (Over-The-Air) dan efisiensi resource tim, terutama jika Anda sudah memiliki tim web yang familiar dengan JavaScript.",
+    "tags": [
+      "react native",
+      "teknologi rn",
+      "pilihan framework",
+      "kapan pakai react native",
+      "javascript mobile"
+    ]
+  },
+  {
+    "id": "B1_006",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Kapan sebaiknya memilih Flutter untuk mobile app?",
+    "answer": "Kami merekomendasikan Flutter [cite: 10] ketika Anda membutuhkan konsistensi UI yang piksel-perfect di iOS dan Android dengan performa tinggi (60fps). Flutter sangat ideal untuk aplikasi dengan desain custom yang kompleks atau brand-heavy, karena mesin rendering-nya memungkinkan fleksibilitas visual yang luar biasa.",
+    "tags": [
+      "flutter",
+      "teknologi flutter",
+      "google flutter",
+      "kapan pakai flutter",
+      "ui performance"
+    ]
+  },
+  {
+    "id": "B1_007",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Apakah bisa develop aplikasi untuk iOS dan Android sekaligus?",
+    "answer": "Sangat bisa. [cite_start]Dengan menggunakan solusi Cross-platform development seperti React Native atau Flutter[cite: 10], kami dapat mendevelop aplikasi untuk kedua platform secara bersamaan dengan satu codebase. Ini adalah strategi efektif untuk menjangkau seluruh pasar pengguna mobile dengan budget dan waktu yang lebih efisien.",
+    "tags": [
+      "multi platform",
+      "android dan ios",
+      "sekaligus dua platform",
+      "dual os",
+      "efisiensi dev"
+    ]
+  },
+  {
+    "id": "B1_008",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Fitur-fitur apa saja yang bisa dibangun dalam aplikasi mobile?",
+    "answer": "Kami dapat membangun berbagai fitur mulai dari yang standar hingga advanced. [cite_start]Keahlian khusus kami adalah mengintegrasikan fitur AI/ML [cite: 11] seperti image recognition, voice assistant, atau sistem rekomendasi personal ke dalam aplikasi mobile Anda. Selain itu, fitur standar seperti push notification, geolocation, dan secure authentication sudah menjadi makanan sehari-hari tim engineering kami.",
+    "tags": [
+      "fitur aplikasi",
+      "kapabilitas",
+      "fitur canggih",
+      "ai integration",
+      "modul aplikasi"
+    ]
+  },
+  {
+    "id": "B1_009",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Apakah bisa integrasi payment gateway dalam aplikasi mobile?",
+    "answer": "Tentu, integrasi payment gateway adalah komponen krusial dalam solusi E-commerce platforms yang kami tawarkan[cite: 14]. Tim kami berpengalaman mengintegrasikan berbagai payment gateway lokal (Midtrans, Xendit) maupun internasional, memastikan transaksi user Anda berjalan aman, lancar, dan real-time.",
+    "tags": [
+      "pembayaran online",
+      "payment gateway",
+      "transaksi digital",
+      "midtrans xendit",
+      "fitur bayar"
+    ]
+  },
+  {
+    "id": "B1_010",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Apakah CodeCraft bisa membuat aplikasi dengan GPS dan maps integration?",
+    "answer": "Ya, kami berpengalaman dalam pengembangan aplikasi berbasis lokasi. [cite_start]Mengingat klien kami mencakup industri Logistik[cite: 80], kami terbiasa mengimplementasikan fitur tracking real-time, routing, dan integrasi peta (Google Maps/Mapbox) yang presisi untuk kebutuhan operasional bisnis Anda.",
+    "tags": [
+      "fitur gps",
+      "lokasi",
+      "maps",
+      "pelacakan",
+      "tracking system"
+    ]
+  },
+  {
+    "id": "B1_011",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Apakah aplikasi mobile bisa support offline mode?",
+    "answer": "Bisa. Kami menerapkan arsitektur 'offline-first' dimana data penting disinpan secara lokal (caching/local database) dan akan disinkronisasi otomatis saat koneksi internet kembali tersedia. [cite_start]Hal ini selaras dengan keahlian kami dalam optimasi aplikasi [cite: 11] untuk memastikan User Experience (UX) tetap terjaga di kondisi sinyal buruk.",
+    "tags": [
+      "mode offline",
+      "tanpa internet",
+      "local storage",
+      "sync data",
+      "koneksi buruk"
+    ]
+  },
+  {
+    "id": "B1_012",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Bagaimana cara handle push notification dalam aplikasi mobile?",
+    "answer": "Kami menggunakan layanan seperti Firebase Cloud Messaging (FCM) atau OneSignal untuk mengelola push notification. [cite_start]Lebih dari sekadar notifikasi biasa, dengan kemampuan AI Solutions kami[cite: 23], kami dapat membantu Anda mengirimkan 'Smart Notifications'—pesan yang dipersonalisasi berdasarkan perilaku user untuk meningkatkan engagement rate.",
+    "tags": [
+      "notifikasi",
+      "push notif",
+      "firebase",
+      "engagement",
+      "pesan otomatis"
+    ]
+  },
+  {
+    "id": "B1_013",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Apakah CodeCraft bantu publish aplikasi ke App Store dan Play Store?",
+    "answer": "Ya, layanan kami mencakup pendampingan end-to-end, termasuk proses deployment ke App Store dan Google Play Store. [cite_start]Sebagai bagian dari 'App maintenance & continuous improvement'[cite: 11], kami akan memastikan aplikasi Anda mematuhi semua guidelines (panduan) toko aplikasi agar proses rilis berjalan mulus.",
+    "tags": [
+      "upload aplikasi",
+      "rilis playstore",
+      "app store submission",
+      "deployment",
+      "publishing"
+    ]
+  },
+  {
+    "id": "B1_014",
+    "category": "Services & Solutions",
+    "sub_category": "Mobile Application Development",
+    "question": "Berapa lama proses review dan approval di App Store dan Play Store?",
+    "answer": "Berdasarkan pengalaman kami merilis ratusan aplikasi, Google Play Store biasanya membutuhkan waktu review 1-7 hari, sedangkan Apple App Store berkisar antara 24-48 jam. [cite_start]Namun, tim QA kami [cite: 74] akan melakukan pre-check menyeluruh untuk meminimalisir risiko penolakan yang bisa memperlambat proses ini.",
+    "tags": [
+      "lama review",
+      "waktu approval",
+      "durasi rilis",
+      "review apple google",
+      "tunggu berapa lama"
+    ]
+  },
+  {
+    "id": "B2_001",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apa saja jenis web development yang ditawarkan oleh CodeCraft?",
+    "answer": "Layanan Web Application Development kami sangat komprehensif, mencakup Progressive Web Apps (PWA), Enterprise Web Applications, E-commerce Platforms, hingga Custom Web Portals & Dashboards [cite: 13-15]. Kami tidak sekadar membuat website, tapi membangun sistem berbasis web yang scalable dan aman.",
+    "tags": [
+      "jasa website",
+      "layanan web",
+      "web dev",
+      "jenis website",
+      "portofolio web"
+    ]
+  },
+  {
+    "id": "B2_002",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apa perbedaan antara website corporate dan web application?",
+    "answer": "Website corporate biasanya bersifat informatif (statis) untuk branding profil perusahaan. [cite_start]Sedangkan Web Application, yang menjadi spesialisasi CodeCraft[cite: 13], adalah sistem interaktif yang memiliki fungsi bisnis kompleks, seperti dashboard manajemen, sistem e-commerce, atau portal data yang terintegrasi dengan database dan API.",
+    "tags": [
+      "beda web dan aplikasi",
+      "web statis dinamis",
+      "corporate web",
+      "web app definition",
+      "fungsi website"
+    ]
+  },
+  {
+    "id": "B2_003",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apa itu Progressive Web App (PWA) dan apa keuntungannya?",
+    "answer": "PWA [cite: 13] adalah teknologi website yang memberikan pengalaman seperti aplikasi mobile (bisa di-install, akses offline, push notification) namun diakses melalui browser. Keuntungannya adalah biaya pengembangan yang lebih rendah dibanding native app, tidak perlu download via App Store, dan performa yang sangat ringan dan cepat.",
+    "tags": [
+      "apa itu pwa",
+      "keunggulan pwa",
+      "web rasa aplikasi",
+      "teknologi web modern",
+      "progressive web app"
+    ]
+  },
+  {
+    "id": "B2_004",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apakah CodeCraft bisa membuat e-commerce platform?",
+    "answer": "Ya, kami berpengalaman membangun E-commerce platforms [cite: 14] yang robust. [cite_start]Kami dapat membangun toko online dari skala kecil hingga marketplace kompleks, lengkap dengan manajemen inventori, integrasi pembayaran, dan fitur rekomendasi produk berbasis AI [cite: 30] untuk meningkatkan penjualan.",
+    "tags": [
+      "bikin toko online",
+      "platform e-commerce",
+      "jual beli online",
+      "marketplace dev",
+      "online shop"
+    ]
+  },
+  {
+    "id": "B2_005",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Platform e-commerce apa saja yang didukung oleh CodeCraft?",
+    "answer": "Kami fleksibel. Kami bisa mengembangkan solusi custom sepenuhnya menggunakan stack modern (React/Next.js, Node.js) atau melakukan kustomisasi pada platform populer. [cite_start]Fokus utama kami adalah memastikan platform tersebut scalable untuk menangani traffic tinggi dan aman untuk transaksi, sesuai standar industri Fintech dan Retail[cite: 80].",
+    "tags": [
+      "platform toko online",
+      "cms e-commerce",
+      "custom e-commerce",
+      "teknologi web",
+      "skalabilitas"
+    ]
+  },
+  {
+    "id": "B2_006",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apakah bisa custom e-commerce development dari scratch?",
+    "answer": "Tentu, dan ini adalah salah satu keahlian utama kami. Membangun dari scratch memungkinkan kami untuk menyesuaikan setiap alur bisnis unik Anda yang tidak bisa diakomodasi oleh template. [cite_start]Kami juga bisa langsung mengintegrasikan fitur 'Personalization & recommendation engines' [cite: 65] yang dirancang khusus untuk karakter pelanggan Anda.",
+    "tags": [
+      "custom web",
+      "buat dari nol",
+      "scratch development",
+      "unik",
+      "fitur khusus"
+    ]
+  },
+  {
+    "id": "B2_007",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apakah web application bisa diintegrasikan dengan sistem ERP existing?",
+    "answer": "Ya, layanan kami mencakup 'API development & integration'[cite: 15]. Tim backend kami berpengalaman menghubungkan web apps baru dengan sistem legacy atau ERP (seperti SAP, Odoo, Oracle) perusahaan Anda, memastikan sinkronisasi data yang seamless antara front-end dan back-office.",
+    "tags": [
+      "integrasi erp",
+      "koneksi sistem",
+      "api integration",
+      "backend connection",
+      "data sync"
+    ]
+  },
+  {
+    "id": "B2_008",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apakah CodeCraft support Single Page Application (SPA)?",
+    "answer": "Pasti. Kami menggunakan framework modern seperti React.js atau Vue.js untuk membangun Single Page Application. [cite_start]SPA memberikan pengalaman pengguna yang sangat cepat dan responsif tanpa perlu reload halaman berulang kali, standar yang kami terapkan untuk 'Enterprise web applications'[cite: 13].",
+    "tags": [
+      "spa",
+      "react js",
+      "single page app",
+      "web cepat",
+      "frontend tech"
+    ]
+  },
+  {
+    "id": "B2_009",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Bagaimana dengan SEO optimization untuk web application?",
+    "answer": "Kami membangun web dengan prinsip SEO-friendly dari level kode (Technical SEO). Untuk aplikasi berbasis SPA/React, kami menggunakan teknik Server-Side Rendering (SSR) atau Next.js agar tetap mudah di-crawl oleh Google. Kami memastikan struktur, meta tags, dan performa (Core Web Vitals) optimal agar web Anda mudah ditemukan.",
+    "tags": [
+      "seo website",
+      "optimasi pencarian",
+      "google ranking",
+      "seo friendly",
+      "technical seo"
+    ]
+  },
+  {
+    "id": "B2_010",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apakah CodeCraft bisa membuat web portal untuk internal perusahaan?",
+    "answer": "Ya, kami sering mengerjakan 'Custom web portals & dashboards' [cite: 15] untuk kebutuhan internal, seperti HR Portal, Sales Dashboard, atau Inventory Management. Kami mengutamakan keamanan data dan Role-Based Access Control (RBAC) untuk memastikan data internal Anda tetap aman.",
+    "tags": [
+      "portal internal",
+      "dashboard admin",
+      "sistem kantor",
+      "intranet",
+      "manajemen data"
+    ]
+  },
+  {
+    "id": "B2_011",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apakah website bisa support multi-language atau internationalization?",
+    "answer": "Bisa. Kami merancang arsitektur aplikasi yang mendukung i18n (Internationalization) sejak awal. Ini memungkinkan konten website Anda disajikan dalam berbagai bahasa secara dinamis, fitur yang penting bagi klien kami yang beroperasi di skala global atau regional.",
+    "tags": [
+      "multi bahasa",
+      "website global",
+      "terjemahan",
+      "i18n",
+      "internationalization"
+    ]
+  },
+  {
+    "id": "B2_012",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Bagaimana dengan web accessibility compliance (WCAG)?",
+    "answer": "CodeCraft berkomitmen pada inklusivitas. Kami menerapkan best practice UI/UX untuk memastikan website dapat diakses oleh semua orang, termasuk penyandang disabilitas (screen reader friendly, kontras warna yang cukup). [cite_start]Hal ini sejalan dengan standar 'Usability testing & iteration' [cite: 22] yang kami jalankan.",
+    "tags": [
+      "aksesibilitas",
+      "wcag",
+      "ramah disabilitas",
+      "standar web",
+      "inklusif"
+    ]
+  },
+  {
+    "id": "B2_013",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apakah CodeCraft bisa develop API untuk third-party integration?",
+    "answer": "Ya, kami menyediakan layanan spesifik untuk 'API development & integration'[cite: 15]. Kami membangun RESTful API atau GraphQL yang aman, terdokumentasi dengan baik (Swagger/OpenAPI), dan scalable, sehingga sistem Anda mudah terhubung dengan aplikasi mobile, partner pihak ketiga, atau layanan cloud lainnya.",
+    "tags": [
+      "pembuatan api",
+      "rest api",
+      "backend service",
+      "integrasi sistem",
+      "konektivitas"
+    ]
+  },
+  {
+    "id": "B2_014",
+    "category": "Services & Solutions",
+    "sub_category": "Web Application Development",
+    "question": "Apakah CodeCraft support headless CMS implementation?",
+    "answer": "Ya, kami mendukung arsitektur Headless CMS (seperti Strapi, Contentful) yang memisahkan backend konten dengan frontend. Ini memberikan fleksibilitas luar biasa bagi tim marketing Anda untuk mengelola konten, sementara tim engineer kami memastikan tampilan di Web atau App tetap optimal dan cepat.",
+    "tags": [
+      "headless cms",
+      "manajemen konten",
+      "strapi contentful",
+      "arsitektur modern",
+      "cms fleksibel"
+    ]
+  },
+  {
+    "id": "B3_001",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Layanan UI/UX design apa saja yang ditawarkan CodeCraft?",
+    "answer": "Layanan UI/UX kami mencakup siklus lengkap desain produk: mulai dari 'User research & persona development', pembuatan 'Wireframing & prototyping', hingga 'High-fidelity UI design'. [cite_start]Kami juga ahli dalam pembuatan 'Design system' untuk konsistensi brand jangka panjang [cite: 18-21].",
+    "tags": [
+      "jasa desain",
+      "layanan ui ux",
+      "desain aplikasi",
+      "prototyping",
+      "research"
+    ]
+  },
+  {
+    "id": "B3_002",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Apa perbedaan antara UI dan UX dalam design?",
+    "answer": "UX (User Experience) berfokus pada riset, alur, dan kemudahan penggunaan ('bagaimana cara kerjanya'), sementara UI (User Interface) berfokus pada visual, warna, dan tipografi ('bagaimana tampilannya')[cite: 18, 20]. Di CodeCraft, kami menyatukan keduanya untuk menciptakan produk yang tidak hanya cantik tapi juga intuitif dan memecahkan masalah user.",
+    "tags": [
+      "beda ui ux",
+      "definisi desain",
+      "visual vs fungsi",
+      "pengalaman pengguna",
+      "antarmuka"
+    ]
+  },
+  {
+    "id": "B3_003",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Apakah bisa menggunakan layanan UI/UX design saja tanpa development?",
+    "answer": "Bisa. [cite_start]Kami menyediakan 'UI/UX Design Services' [cite: 16] sebagai layanan mandiri (standalone). [cite_start]Jika Anda sudah memiliki tim developer sendiri, kami siap menyuplai aset desain lengkap, prototype, dan guideline (Design System) [cite: 21] yang siap dieksekusi oleh tim engineering Anda.",
+    "tags": [
+      "jasa desain saja",
+      "desain tanpa coding",
+      "design only",
+      "aset desain",
+      "kolaborasi tim"
+    ]
+  },
+  {
+    "id": "B3_004",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Bagaimana proses UI/UX design di CodeCraft dari awal sampai selesai?",
+    "answer": "Proses kami dimulai dengan Empati (User Research & Persona), diikuti oleh Define & Ideate (Wireframing), kemudian Prototyping, dan diakhiri dengan 'High-fidelity UI design' serta 'Usability testing & iteration' [cite: 18-22]. Siklus ini memastikan desain yang dihasilkan tervalidasi oleh data dan kebutuhan pengguna, bukan sekadar asumsi.",
+    "tags": [
+      "alur kerja desain",
+      "tahapan ui ux",
+      "design thinking",
+      "proses kreatif",
+      "workflow"
+    ]
+  },
+  {
+    "id": "B3_005",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Berapa lama waktu yang dibutuhkan untuk proses UI/UX design?",
+    "answer": "Durasi bergantung pada kompleksitas proyek. [cite_start]Namun, karena kami menggunakan pendekatan 'Wireframing & prototyping' [cite: 19] yang efisien, kami bisa mempercepat fase iterasi awal. Untuk aplikasi standar, fase desain biasanya memakan waktu 2-4 minggu hingga finalisasi High-fidelity UI.",
+    "tags": [
+      "lama desain",
+      "waktu pengerjaan",
+      "timeline ui ux",
+      "durasi proyek",
+      "estimasi waktu"
+    ]
+  },
+  {
+    "id": "B3_006",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Apakah ada user research dan usability testing dalam proses design?",
+    "answer": "Wajib ada. Kami percaya desain yang baik berbasis data. [cite_start]Layanan kami mencakup 'User research & persona development' di awal untuk memahami target audiens, serta 'Usability testing & iteration' [cite: 18, 22] di akhir untuk menguji apakah solusi desain kami benar-benar mudah digunakan sebelum masuk ke tahap coding.",
+    "tags": [
+      "riset pengguna",
+      "tes usabilitas",
+      "uji coba desain",
+      "data driven design",
+      "validasi user"
+    ]
+  },
+  {
+    "id": "B3_007",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Tools apa yang digunakan CodeCraft untuk UI/UX design?",
+    "answer": "Kami menggunakan tools standar industri terkini. Figma adalah alat utama kami untuk kolaborasi desain real-time, mulai dari wireframe hingga High-fidelity UI. [cite_start]Kami juga menggunakan tools pendukung untuk prototyping dan testing untuk memastikan hasil 'Wireframing & prototyping' [cite: 19] kami akurat dan interaktif.",
+    "tags": [
+      "software desain",
+      "figma",
+      "alat ui ux",
+      "tools prototyping",
+      "standar industri"
+    ]
+  },
+  {
+    "id": "B3_008",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Deliverable UI/UX design diberikan dalam format apa?",
+    "answer": "Anda akan menerima akses file master (biasanya Figma) yang rapi, aset grafis yang siap export (SVG/PNG), interactive prototype link, dan yang terpenting: 'Design system creation'[cite: 21]. Design system ini berisi panduan font, warna, dan komponen UI agar tim developer dapat mengimplementasikannya dengan presisi.",
+    "tags": [
+      "hasil kerja",
+      "file serah terima",
+      "output desain",
+      "format file",
+      "design handover"
+    ]
+  },
+  {
+    "id": "B3_009",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Apakah CodeCraft bisa redesign aplikasi atau website yang sudah existing?",
+    "answer": "Sangat bisa. [cite_start]Kami sering menangani proyek 'Mobile app modernization' [cite: 11] atau web revamp. Kami akan melakukan audit UX pada aplikasi lama Anda, mengidentifikasi titik frustrasi user (pain points), dan merancang ulang antarmuka yang lebih segar, modern, dan konversinya lebih tinggi.",
+    "tags": [
+      "desain ulang",
+      "redesign",
+      "perbaikan tampilan",
+      "revamp aplikasi",
+      "modernisasi ui"
+    ]
+  },
+  {
+    "id": "B3_010",
+    "category": "Services & Solutions",
+    "sub_category": "UI/UX Design Services",
+    "question": "Berapa kali revisi design yang diperbolehkan dalam project?",
+    "answer": "Kami menerapkan sistem 'Usability testing & iteration'[cite: 22], yang berarti revisi adalah bagian dari proses penyempurnaan. Biasanya kami menyediakan 2-3 putaran revisi mayor di setiap fase (Wireframe dan Hi-Fi) untuk memastikan desain akhir sesuai visi Anda dan kebutuhan user tanpa menghambat timeline development.",
+    "tags": [
+      "kebijakan revisi",
+      "jumlah perbaikan",
+      "aturan revisi",
+      "iterasi desain",
+      "batas koreksi"
+    ]
+  },
+  {
+    "id": "B4_001",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Layanan AI dan Machine Learning apa saja yang ditawarkan CodeCraft?",
+    "answer": "CodeCraft menawarkan solusi AI komprehensif mulai dari pengembangan model Custom AI/ML, Natural Language Processing (NLP), hingga Computer Vision[cite: 25, 28, 29]. [cite_start]Kami juga mengkhususkan diri dalam aplikasi Generative AI seperti chatbot berbasis LLM dan sistem RAG (Retrieval-Augmented Generation)[cite: 31, 34, 41]. [cite_start]Dengan dukungan 10+ AI/ML Engineers, kami siap membantu integrasi AI end-to-end untuk bisnis Anda[cite: 71].",
+    "tags": [
+      "jasa ai",
+      "machine learning",
+      "layanan ml",
+      "solusi cerdas",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "id": "B4_002",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apa itu AI dan Machine Learning secara sederhana?",
+    "answer": "Secara sederhana, AI adalah simulasi kecerdasan manusia dalam mesin yang diprogram untuk berpikir seperti manusia. Machine Learning adalah bagian dari AI di mana mesin belajar dari data untuk meningkatkan kinerjanya tanpa perlu diprogram secara eksplisit untuk setiap tugas. [cite_start]Di CodeCraft, kami menggunakan teknologi ini untuk mengotomatisasi proses bisnis dan memberikan wawasan prediktif[cite: 29, 43].",
+    "tags": [
+      "definisi ai",
+      "apa itu ml",
+      "penjelasan sederhana",
+      "dasar ai",
+      "konsep machine learning"
+    ]
+  },
+  {
+    "id": "B4_003",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apa perbedaan antara AI, Machine Learning, dan Deep Learning?",
+    "answer": "Anda bisa membayangkannya sebagai lingkaran konsentris: AI adalah payung utamanya, Machine Learning adalah subset AI yang menggunakan statistik untuk mencari pola data, dan Deep Learning adalah teknik ML yang lebih canggih menggunakan 'neural networks' berlapis. [cite_start]Tim kami menguasai ketiganya, menggunakan framework seperti TensorFlow dan PyTorch untuk membangun solusi yang paling tepat bagi kebutuhan Anda[cite: 59].",
+    "tags": [
+      "beda ai ml dl",
+      "tingkatan ai",
+      "neural networks",
+      "deep learning",
+      "teknologi ai"
+    ]
+  },
+  {
+    "id": "B4_004",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Use case AI apa yang paling populer dan bermanfaat untuk bisnis?",
+    "answer": "Saat ini, use case yang paling berdampak adalah 'Intelligent chatbots & virtual assistants' untuk efisiensi layanan pelanggan [cite: 61][cite_start], 'Document processing & automation' untuk mengurangi kerja manual [cite: 36, 62][cite_start], serta 'Business intelligence & predictive analytics' untuk pengambilan keputusan berbasis data[cite: 64]. [cite_start]Kami telah mengimplementasikan 30+ proyek AI di bidang-bidang ini[cite: 78].",
+    "tags": [
+      "contoh kasus ai",
+      "manfaat bisnis",
+      "aplikasi populer",
+      "use case",
+      "implementasi ai"
+    ]
+  },
+  {
+    "id": "B4_005",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apakah CodeCraft bisa membuat chatbot dengan AI?",
+    "answer": "Tentu saja. [cite_start]Kami ahli dalam membangun 'LLM-powered chatbots & virtual assistants'[cite: 34]. [cite_start]Berbeda dengan chatbot kaku zaman dulu, chatbot kami menggunakan teknologi Generative AI yang mampu memahami konteks percakapan yang kompleks dan memberikan jawaban yang natural seperti manusia[cite: 31, 37].",
+    "tags": [
+      "bikin chatbot",
+      "bot pintar",
+      "virtual assistant",
+      "chatgpt bisnis",
+      "ai conversation"
+    ]
+  },
+  {
+    "id": "B4_006",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apa perbedaan chatbot AI vs chatbot rule-based biasa?",
+    "answer": "Chatbot rule-based hanya bisa menjawab sesuai skenario 'jika-maka' yang sudah ditentukan sebelumnya. [cite_start]Sebaliknya, Chatbot AI yang kami kembangkan menggunakan 'Generative AI' dan NLP, sehingga bisa memahami variasi bahasa, konteks, dan bahkan menjawab pertanyaan yang belum pernah diprogram secara spesifik sebelumnya[cite: 28, 31, 34].",
+    "tags": [
+      "chatbot cerdas",
+      "beda bot",
+      "rule based vs ai",
+      "keunggulan ai chat",
+      "teknologi percakapan"
+    ]
+  },
+  {
+    "id": "B4_007",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apa itu RAG (Retrieval-Augmented Generation)?",
+    "answer": "RAG adalah teknik canggih di mana kami menghubungkan model AI (seperti GPT-4) dengan data internal perusahaan Anda secara real-time. [cite_start]CodeCraft membangun 'Custom RAG systems' [cite: 41] agar AI bisa menjawab pertanyaan berdasarkan dokumen PDF, database, atau SOP perusahaan Anda secara akurat tanpa halusinasi.",
+    "tags": [
+      "apa itu rag",
+      "retrieval augmented generation",
+      "ai data internal",
+      "chat dokumen",
+      "knowledge base ai"
+    ]
+  },
+  {
+    "id": "B4_008",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Kapan sebaiknya menggunakan RAG vs fine-tuning model AI?",
+    "answer": "Gunakan RAG jika Anda ingin AI menjawab berdasarkan data terkini yang sering berubah (seperti stok barang atau berita). [cite_start]Gunakan 'Fine-tuning pre-trained models' [cite: 42] jika Anda ingin mengubah cara bicara AI, gaya bahasa, atau mengajarkannya tugas yang sangat spesifik dan berulang. Kami sering mengombinasikan keduanya untuk hasil terbaik.",
+    "tags": [
+      "rag vs finetuning",
+      "strategi ai",
+      "memilih metode",
+      "custom model",
+      "optimasi ai"
+    ]
+  },
+  {
+    "id": "B4_009",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apakah bisa integrasi ChatGPT atau Claude API ke aplikasi saya?",
+    "answer": "Sangat bisa. [cite_start]Kami menyediakan layanan 'Integration OpenAI, Anthropic Claude, Google AI APIs'[cite: 40]. Kami akan menangani koneksi API yang aman, manajemen token cost, hingga 'Prompt Engineering' agar aplikasi Anda memiliki kecerdasan setara ChatGPT namun tetap dalam kendali brand Anda.",
+    "tags": [
+      "integrasi api",
+      "pasang chatgpt",
+      "openai api",
+      "claude ai",
+      "koneksi ai"
+    ]
+  },
+  {
+    "id": "B4_010",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apakah perlu data dalam jumlah besar untuk AI project?",
+    "answer": "Tidak selalu. Dengan teknologi 'Transfer Learning' dan API model besar yang sudah ada, kami bisa membangun solusi AI yang powerful dengan data yang minim. [cite_start]Namun, untuk 'Custom AI/ML Model Development' yang spesifik dari nol, data yang berkualitas memang menjadi kunci[cite: 25, 47].",
+    "tags": [
+      "kebutuhan data",
+      "big data",
+      "dataset ai",
+      "syarat data",
+      "training data"
+    ]
+  },
+  {
+    "id": "B4_011",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Bagaimana jika saya tidak memiliki data untuk training AI model?",
+    "answer": "Jangan khawatir. [cite_start]Layanan kami mencakup 'Data strategy & preparation'[cite: 47]. Kami bisa membantu Anda mengumpulkan data, melakukan cleaning, atau menggunakan teknik synthetic data generation. Kami juga bisa memulai dengan model pre-trained yang sudah pintar dan menyesuaikannya seiring berjalannya waktu.",
+    "tags": [
+      "tidak punya data",
+      "strategi data",
+      "persiapan data",
+      "data cleaning",
+      "solusi data"
+    ]
+  },
+  {
+    "id": "B4_012",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apakah CodeCraft bisa handle Computer Vision project?",
+    "answer": "Ya, kami memiliki keahlian khusus dalam 'Computer Vision & Image Recognition'[cite: 29]. [cite_start]Kami telah mengerjakan use case seperti 'Image recognition untuk quality control' di pabrik dan sistem pemantauan otomatis[cite: 65]. [cite_start]Tim kami menggunakan framework canggih seperti PyTorch dan TensorFlow untuk visi komputer[cite: 59].",
+    "tags": [
+      "computer vision",
+      "pengenalan gambar",
+      "image recognition",
+      "ai kamera",
+      "visual ai"
+    ]
+  },
+  {
+    "id": "B4_013",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apa itu NLP (Natural Language Processing) dan apa kegunaannya?",
+    "answer": "NLP adalah kemampuan AI untuk memahami bahasa manusia. [cite_start]Kami menggunakan NLP [cite: 28] [cite_start]untuk berbagai solusi seperti 'Sentiment analysis untuk social media monitoring' [cite: 65][cite_start], ekstraksi informasi otomatis dari dokumen PDF [cite: 62][cite_start], hingga mesin pencari cerdas (Semantic search engines)[cite: 63].",
+    "tags": [
+      "nlp",
+      "pemrosesan bahasa",
+      "analisis teks",
+      "text mining",
+      "pemahaman bahasa"
+    ]
+  },
+  {
+    "id": "B4_014",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apakah CodeCraft bisa membuat recommendation system?",
+    "answer": "Ya, kami membangun 'Recommendation Systems' dan 'Personalization engines' [cite: 30, 65] yang mirip dengan cara Netflix atau E-commerce raksasa merekomendasikan produk. Sistem ini menganalisis perilaku user Anda untuk meningkatkan konversi penjualan dan engagement pengguna secara signifikan.",
+    "tags": [
+      "sistem rekomendasi",
+      "personalization",
+      "fitur rekomendasi",
+      "mesin rekomendasi",
+      "upselling ai"
+    ]
+  },
+  {
+    "id": "B4_015",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Bagaimana dengan predictive analytics dan forecasting menggunakan AI?",
+    "answer": "Ini adalah salah satu kekuatan kami. [cite_start]Kami membantu perusahaan melakukan 'Predictive Analytics & Forecasting' [cite: 29] untuk meramal tren penjualan, kebutuhan stok, atau perilaku pasar. [cite_start]Dengan 'Business intelligence' berbasis AI[cite: 64], Anda bisa mengambil keputusan strategis berdasarkan data masa depan, bukan hanya data masa lalu.",
+    "tags": [
+      "prediksi bisnis",
+      "forecasting",
+      "analisis prediktif",
+      "peramalan data",
+      "future trends"
+    ]
+  },
+  {
+    "id": "B4_016",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apakah AI solution bisa di-customize untuk industri tertentu?",
+    "answer": "Sangat bisa. [cite_start]Kami telah melayani klien dari industri 'Fintech, Healthcare, Logistik, hingga Pemerintahan'[cite: 80]. [cite_start]Setiap solusi AI kami dimulai dengan 'Use case identification' [cite: 46] untuk memastikan algoritma yang kami bangun relevan dengan masalah spesifik di industri Anda.",
+    "tags": [
+      "ai industri",
+      "solusi khusus",
+      "custom ai",
+      "sektor bisnis",
+      "adaptasi ai"
+    ]
+  },
+  {
+    "id": "B4_017",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Berapa estimasi biaya AI project dibandingkan aplikasi biasa?",
+    "answer": "Proyek AI umumnya membutuhkan investasi lebih tinggi di awal karena kompleksitas komputasi dan data. Namun, ROI (Return on Investment) yang dihasilkan dari otomatisasi dan efisiensi jauh lebih besar. [cite_start]Kami juga menawarkan layanan 'Cloud cost optimization' [cite: 53] untuk memastikan biaya operasional model AI Anda tetap efisien pasca-deployment.",
+    "tags": [
+      "biaya ai",
+      "harga proyek",
+      "investasi ai",
+      "budgeting",
+      "cost efficiency"
+    ]
+  },
+  {
+    "id": "B4_018",
+    "category": "Services & Solutions",
+    "sub_category": "AI & Machine Learning Solutions",
+    "question": "Apakah ada pertimbangan etika atau ethical consideration dalam AI project?",
+    "answer": "Kami menaruh perhatian besar pada 'AI ethics & governance'[cite: 48]. CodeCraft memastikan model yang kami bangun tidak bias, transparan, dan aman data. [cite_start]Kami melakukan 'AI readiness assessment' [cite: 45] yang mencakup aspek keamanan dan kepatuhan regulasi sebelum proyek dimulai.",
+    "tags": [
+      "etika ai",
+      "keamanan ai",
+      "ai governance",
+      "tanggung jawab",
+      "regulasi"
+    ]
+  },
+  {
+    "id": "B5_001",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Layanan cloud solutions apa saja yang ditawarkan CodeCraft?",
+    "answer": "CodeCraft menyediakan solusi cloud end-to-end, mulai dari 'Cloud migration' untuk memindahkan sistem Anda ke awan, 'Infrastructure automation', hingga 'Monitoring & performance optimization'[cite: 51, 53]. Kami memastikan infrastruktur Anda scalable, aman, dan hemat biaya.",
+    "tags": [
+      "layanan cloud",
+      "jasa server",
+      "infrastruktur it",
+      "cloud computing",
+      "solusi server"
+    ]
+  },
+  {
+    "id": "B5_002",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Cloud provider mana saja yang didukung oleh CodeCraft?",
+    "answer": "Kami bersikap agnostik namun ahli di platform utama. [cite_start]Kami mendukung migrasi dan pengelolaan penuh untuk AWS (Amazon Web Services), Google Cloud Platform (GCP), dan Microsoft Azure[cite: 51]. Kami akan merekomendasikan provider yang paling cocok dengan tech stack dan budget Anda.",
+    "tags": [
+      "aws",
+      "google cloud",
+      "azure",
+      "provider cloud",
+      "server hosting"
+    ]
+  },
+  {
+    "id": "B5_003",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Apakah CodeCraft adalah AWS Partner resmi?",
+    "answer": "Tim DevOps kami terdiri dari engineer bersertifikasi yang sangat berpengalaman dalam ekosistem AWS. [cite_start]Kami secara aktif menangani 'Cloud migration (AWS...)' dan deployment kompleks menggunakan layanan AWS seperti SageMaker untuk AI[cite: 51, 59]. Kapabilitas kami setara dengan standar partner global.",
+    "tags": [
+      "aws partner",
+      "sertifikasi aws",
+      "ahli aws",
+      "konsultan aws",
+      "kompetensi cloud"
+    ]
+  },
+  {
+    "id": "B5_004",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Apa keuntungan migrate aplikasi ke cloud?",
+    "answer": "Migrasi ke cloud memberikan fleksibilitas (scalability) untuk menampung lonjakan user, keamanan data yang lebih baik, dan efisiensi biaya operasional jangka panjang. [cite_start]Layanan 'Cloud migration' kami [cite: 51] dirancang untuk meminimalisir downtime saat transisi sehingga bisnis Anda tetap berjalan lancar.",
+    "tags": [
+      "manfaat cloud",
+      "kenapa migrasi",
+      "kelebihan cloud",
+      "pindah server",
+      "efisiensi"
+    ]
+  },
+  {
+    "id": "B5_005",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Apakah CodeCraft bisa bantu cloud migration dari on-premise?",
+    "answer": "Ya, itu adalah spesialisasi kami. Kami membantu transisi dari server fisik (on-premise) ke lingkungan cloud modern. [cite_start]Proses ini mencakup 'Infrastructure automation' [cite: 51] agar infrastruktur baru Anda lebih mudah dikelola dan tidak lagi bergantung pada hardware fisik yang rentan rusak.",
+    "tags": [
+      "migrasi server",
+      "on premise ke cloud",
+      "pindah data center",
+      "transformasi infrastruktur",
+      "lift and shift"
+    ]
+  },
+  {
+    "id": "B5_006",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Bagaimana dengan multi-cloud strategy atau hybrid cloud?",
+    "answer": "Kami mendukung strategi modern ini. [cite_start]Karena kami menguasai AWS, Google Cloud, dan Azure sekaligus[cite: 51], kami bisa merancang arsitektur multi-cloud untuk redundansi (backup) atau hybrid cloud untuk kepatuhan regulasi data tertentu. Tujuannya adalah memberikan ketahanan sistem terbaik bagi Anda.",
+    "tags": [
+      "multi cloud",
+      "hybrid cloud",
+      "strategi server",
+      "arsitektur cloud",
+      "redundansi"
+    ]
+  },
+  {
+    "id": "B5_007",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Apa itu DevOps dan mengapa penting untuk development?",
+    "answer": "DevOps adalah budaya dan praktik yang menyatukan tim Development (pengembang) dan Operations (infrastruktur). [cite_start]Di CodeCraft, kami memiliki 5+ DevOps Engineers [cite: 73] yang memastikan kode program bisa dirilis lebih cepat, lebih sering, dan lebih aman tanpa merusak sistem yang sedang berjalan.",
+    "tags": [
+      "apa itu devops",
+      "pentingnya devops",
+      "automation",
+      "kerjasama tim",
+      "speed delivery"
+    ]
+  },
+  {
+    "id": "B5_008",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Apakah setup CI/CD pipeline termasuk dalam service CodeCraft?",
+    "answer": "Ya, 'CI/CD pipeline setup' adalah standar operasional kami[cite: 52]. Ini memungkinkan setiap perubahan kode yang dibuat developer langsung dites dan dideploy secara otomatis. Hasilnya? Bug lebih sedikit dan fitur baru sampai ke tangan user Anda dalam hitungan jam, bukan minggu.",
+    "tags": [
+      "ci cd",
+      "pipeline",
+      "deployment otomatis",
+      "continuous integration",
+      "delivery"
+    ]
+  },
+  {
+    "id": "B5_009",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Bagaimana dengan monitoring dan alerting untuk production environment?",
+    "answer": "Kami tidak meninggalkan Anda setelah deployment. [cite_start]Kami menyediakan layanan 'Monitoring & performance optimization'[cite: 53]. Kami memasang sistem alerting yang akan memberitahu tim kami jika ada anomali server, sehingga kami bisa memperbaikinya bahkan sebelum user Anda menyadarinya.",
+    "tags": [
+      "monitoring server",
+      "alert system",
+      "maintenance",
+      "uptime",
+      "performance"
+    ]
+  },
+  {
+    "id": "B5_010",
+    "category": "Services & Solutions",
+    "sub_category": "Cloud Solutions & DevOps",
+    "question": "Apakah ada layanan cloud cost optimization?",
+    "answer": "Tentu saja. Salah satu masalah terbesar cloud adalah biaya yang membengkak tak terkendali. [cite_start]Layanan 'Cloud cost optimization' kami [cite: 53] akan mengaudit penggunaan resource Anda, mematikan server zombie, dan memilih instance yang tepat untuk menghemat budget IT Anda hingga 30-40%.",
+    "tags": [
+      "hemat biaya server",
+      "optimasi budget",
+      "cloud cost",
+      "efisiensi biaya",
+      "audit cloud"
+    ]
+  },
+  {
+    "id": "B6_001",
+    "category": "Services & Solutions",
+    "sub_category": "Digital Consulting & Strategy",
+    "question": "Layanan digital consulting apa saja yang ditawarkan CodeCraft?",
+    "answer": "Layanan konsultasi kami dirancang untuk memandu arah teknologi bisnis Anda. [cite_start]Kami menawarkan 'Digital transformation roadmap', 'Technology stack recommendation', hingga 'Agile transformation consulting'[cite: 56]. Kami bertindak sebagai mitra strategis, bukan sekadar vendor teknis.",
+    "tags": [
+      "konsultan it",
+      "jasa konsultasi",
+      "strategi digital",
+      "advisory",
+      "tech consultant"
+    ]
+  },
+  {
+    "id": "B6_002",
+    "category": "Services & Solutions",
+    "sub_category": "Digital Consulting & Strategy",
+    "question": "Apa itu digital transformation consulting?",
+    "answer": "Ini adalah layanan di mana kami membantu perusahaan tradisional beralih menjadi perusahaan berbasis digital. [cite_start]Kami menyusun 'Digital transformation roadmap' [cite: 56] yang jelas, mulai dari digitalisasi proses manual, adopsi cloud, hingga implementasi AI untuk meningkatkan daya saing bisnis Anda.",
+    "tags": [
+      "transformasi digital",
+      "digitalisasi bisnis",
+      "roadmap digital",
+      "modernisasi",
+      "perubahan bisnis"
+    ]
+  },
+  {
+    "id": "B6_003",
+    "category": "Services & Solutions",
+    "sub_category": "Digital Consulting & Strategy",
+    "question": "Apakah ada layanan technical audit untuk sistem existing?",
+    "answer": "Ya, kami menyediakan 'Technical audit & code review'[cite: 56]. Jika Anda merasa aplikasi Anda lambat, sering error, atau sulit dikembangkan, tim senior kami akan membedah kode dan infrastruktur Anda untuk menemukan akar masalahnya dan memberikan rekomendasi perbaikan.",
+    "tags": [
+      "audit sistem",
+      "cek coding",
+      "review aplikasi",
+      "kesehatan sistem",
+      "bug hunting"
+    ]
+  },
+  {
+    "id": "B6_004",
+    "category": "Services & Solutions",
+    "sub_category": "Digital Consulting & Strategy",
+    "question": "Bagaimana proses MVP (Minimum Viable Product) strategy di CodeCraft?",
+    "answer": "Kami sangat mendukung pendekatan Lean Startup melalui 'MVP development strategy'[cite: 56]. Kami membantu Anda memilah fitur mana yang krusial untuk dirilis pertama kali agar Anda bisa memvalidasi ide bisnis ke pasar secepat mungkin dengan budget yang efisien, tanpa membuang waktu membuat fitur yang tidak perlu.",
+    "tags": [
+      "strategi mvp",
+      "produk awal",
+      "rilis cepat",
+      "validasi ide",
+      "lean startup"
+    ]
+  },
+  {
+    "id": "B6_005",
+    "category": "Services & Solutions",
+    "sub_category": "Digital Consulting & Strategy",
+    "question": "Apakah CodeCraft bisa review dan improve existing codebase?",
+    "answer": "Bisa. [cite_start]Layanan 'Code review' dan 'App maintenance & continuous improvement' [cite: 11, 56] kami tujukan untuk merapikan 'spaghetti code' warisan vendor lama. Kami akan melakukan refactoring agar kode Anda menjadi bersih, mudah dibaca, dan mudah dikembangkan (scalable) untuk masa depan.",
+    "tags": [
+      "perbaikan kode",
+      "refactoring",
+      "code review",
+      "pembersihan bug",
+      "legacy code"
+    ]
+  },
+  {
+    "id": "B6_006",
+    "category": "Services & Solutions",
+    "sub_category": "Digital Consulting & Strategy",
+    "question": "Apakah tersedia layanan technology roadmap planning?",
+    "answer": "Ya, kami membantu menyusun 'Technology stack recommendation' dan roadmap jangka panjang[cite: 56]. Kami akan menyarankan teknologi mana yang 'future-proof' untuk 3-5 tahun ke depan, sehingga investasi teknologi Anda tidak sia-sia dan tetap relevan dengan perkembangan zaman.",
+    "tags": [
+      "perencanaan teknologi",
+      "roadmap it",
+      "rekomendasi tech",
+      "rencana jangka panjang",
+      "strategi it"
+    ]
+  }
+]

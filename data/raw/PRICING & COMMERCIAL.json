@@ -1,0 +1,338 @@
+[
+  {
+    "id": "C1_001",
+    "category": "Pricing & Commercial",
+    "sub_category": "General Pricing",
+    "question": "Berapa estimasi biaya untuk membuat aplikasi mobile?",
+    "answer": "Biaya pengembangan aplikasi mobile di CodeCraft sangat bervariasi tergantung pada kompleksitas fitur dan platform yang dituju (iOS, Android, atau keduanya). Sebagai gambaran kasar, proyek sederhana bisa dimulai dari puluhan juta rupiah, sementara aplikasi enterprise dengan integrasi AI yang kompleks bisa mencapai ratusan juta. Kami menyarankan sesi konsultasi gratis untuk mendapatkan estimasi yang akurat sesuai kebutuhan spesifik Anda.",
+    "tags": [
+      "biaya aplikasi",
+      "harga buat app",
+      "cost mobile app",
+      "budget aplikasi",
+      "tarif developer"
+    ]
+  },
+  {
+    "id": "C1_002",
+    "category": "Pricing & Commercial",
+    "sub_category": "General Pricing",
+    "question": "Berapa estimasi biaya untuk membuat web application?",
+    "answer": "Untuk Web Application, investasi biaya dipengaruhi oleh skala sistem, mulai dari landing page interaktif hingga sistem ERP atau SaaS yang kompleks. Kami menawarkan struktur harga yang transparan berdasarkan modul yang dikembangkan. Hubungi tim kami untuk breakdown biaya yang disesuaikan dengan teknologi stack (seperti React atau Next.js) yang paling efisien untuk bisnis Anda.",
+    "tags": [
+      "biaya website",
+      "harga web app",
+      "web development cost",
+      "budget website",
+      "pembuatan web"
+    ]
+  },
+  {
+    "id": "C1_003",
+    "category": "Pricing & Commercial",
+    "sub_category": "General Pricing",
+    "question": "Berapa estimasi biaya untuk AI project?",
+    "answer": "Proyek AI memiliki struktur biaya yang unik karena melibatkan fase pengolahan data, pelatihan model, dan integrasi sistem. Biaya dapat berkisar dari proof-of-concept (PoC) yang terjangkau hingga solusi enterprise skala penuh. Kami selalu memulai dengan 'AI readiness assessment' untuk memberikan estimasi ROI (Return on Investment) yang jelas sebelum Anda mengeluarkan biaya besar.",
+    "tags": [
+      "biaya ai",
+      "harga proyek ai",
+      "investasi ai",
+      "budget machine learning",
+      "cost ai"
+    ]
+  },
+  {
+    "id": "C1_004",
+    "category": "Pricing & Commercial",
+    "sub_category": "General Pricing",
+    "question": "Apa saja faktor yang mempengaruhi harga development project?",
+    "answer": "Ada beberapa variabel utama: kompleksitas fitur, jumlah platform (Web/Mobile), teknologi yang digunakan (termasuk lisensi API pihak ketiga), tingkat kustomisasi desain UI/UX, dan urgensi timeline. Di CodeCraft, kami memberikan rincian transparan tentang bagaimana setiap faktor ini berkontribusi pada total investasi Anda.",
+    "tags": [
+      "faktor harga",
+      "penentu biaya",
+      "variabel cost",
+      "kenapa mahal",
+      "rincian harga"
+    ]
+  },
+  {
+    "id": "C1_005",
+    "category": "Pricing & Commercial",
+    "sub_category": "General Pricing",
+    "question": "Berapa budget minimal untuk memulai project dengan CodeCraft?",
+    "answer": "Kami melayani berbagai skala bisnis, dari startup hingga enterprise. Meskipun kami tidak mematok angka mati, kami biasanya menangani proyek dengan nilai strategis yang memastikan kualitas 'precision engineering' kami dapat tersampaikan dengan baik. Diskusikan budget Anda dengan kami, dan kami akan jujur mengenai solusi terbaik yang bisa kami tawarkan dalam rentang tersebut.",
+    "tags": [
+      "minimal budget",
+      "harga terendah",
+      "start from",
+      "biaya minimal",
+      "modal awal"
+    ]
+  },
+  {
+    "id": "C1_006",
+    "category": "Pricing & Commercial",
+    "sub_category": "General Pricing",
+    "question": "Apakah ada paket bundling untuk multiple services sekaligus?",
+    "answer": "Tentu saja. Kami sering memberikan penawaran komersial yang menarik untuk klien yang mengambil solusi end-to-end, misalnya pengembangan Mobile App sekaligus Web Dashboard dan integrasi AI. Paket bundling ini tidak hanya lebih efisien secara biaya, tetapi juga menjamin integrasi teknis yang lebih mulus antar platform.",
+    "tags": [
+      "paket hemat",
+      "bundling",
+      "diskon paket",
+      "layanan lengkap",
+      "all in one"
+    ]
+  },
+  {
+    "id": "C1_007",
+    "category": "Pricing & Commercial",
+    "sub_category": "General Pricing",
+    "question": "Bagaimana CodeCraft menghitung dan memberikan estimasi biaya?",
+    "answer": "Kami menggunakan pendekatan 'man-days' atau 'story points' yang dikalikan dengan rate tenaga ahli kami. Setelah memahami kebutuhan Anda, tim analis kami akan membedah proyek menjadi fitur-fitur kecil dan mengestimasi waktu pengerjaan untuk masing-masing item. Transparansi ini memastikan Anda membayar untuk value yang jelas, bukan sekadar tebakan angka.",
+    "tags": [
+      "cara hitung",
+      "metode estimasi",
+      "kalkulasi biaya",
+      "perhitungan harga",
+      "pricing model"
+    ]
+  },
+  {
+    "id": "C1_008",
+    "category": "Pricing & Commercial",
+    "sub_category": "General Pricing",
+    "question": "Apakah harga bisa dinegosiasi atau negotiable?",
+    "answer": "Kami terbuka untuk diskusi. Fokus kami adalah memberikan solusi terbaik (best value) sesuai anggaran Anda. Jika budget terbatas, alih-alih menurunkan kualitas, kami biasanya menyarankan penyesuaian lingkup kerja (scope adjustment) atau pentahapan fitur (phasing) agar proyek tetap bisa berjalan dengan standar kualitas CodeCraft.",
+    "tags": [
+      "nego harga",
+      "tawar menawar",
+      "diskon",
+      "flexibility",
+      "penyesuaian budget"
+    ]
+  },
+  {
+    "id": "C2_001",
+    "category": "Pricing & Commercial",
+    "sub_category": "Payment Terms",
+    "question": "Bagaimana sistem pembayaran di CodeCraft Indonesia?",
+    "answer": "Kami menerapkan sistem pembayaran berbasis termin (milestones) yang progresif. Ini dirancang untuk melindungi kedua belah pihak dan menjaga cash flow proyek tetap sehat. Pembayaran dilakukan secara bertahap sesuai dengan kemajuan proyek yang telah disepakati dan divalidasi bersama.",
+    "tags": [
+      "cara bayar",
+      "sistem pembayaran",
+      "termin",
+      "pembayaran bertahap",
+      "payment method"
+    ]
+  },
+  {
+    "id": "C2_002",
+    "category": "Pricing & Commercial",
+    "sub_category": "Payment Terms",
+    "question": "Apa itu milestone-based payment dan bagaimana cara kerjanya?",
+    "answer": "Milestone-based payment artinya Anda membayar setiap kali kami menyelesaikan tahap tertentu (misal: setelah Desain UI selesai, setelah Alpha Release, setelah UAT). Ini memberikan jaminan keamanan bagi Anda karena pembayaran berikutnya hanya dilakukan jika hasil kerja tahap sebelumnya sudah sesuai dengan ekspektasi.",
+    "tags": [
+      "pembayaran milestone",
+      "termin proyek",
+      "tahapan bayar",
+      "progress payment",
+      "keamanan transaksi"
+    ]
+  },
+  {
+    "id": "C2_003",
+    "category": "Pricing & Commercial",
+    "sub_category": "Payment Terms",
+    "question": "Berapa biasanya persentase down payment yang diminta?",
+    "answer": "Standar industri yang kami terapkan biasanya berkisar antara 20% hingga 30% sebagai Down Payment (DP) untuk komitmen awal dan alokasi resource tim. Sisa pembayaran akan dibagi rata ke dalam beberapa termin milestone berikutnya hingga proyek selesai (handover).",
+    "tags": [
+      "dp",
+      "uang muka",
+      "persentase dp",
+      "down payment",
+      "pembayaran awal"
+    ]
+  },
+  {
+    "id": "C2_004",
+    "category": "Pricing & Commercial",
+    "sub_category": "Payment Terms",
+    "question": "Apakah bisa cicil atau ada payment terms yang fleksibel?",
+    "answer": "Untuk proyek jangka panjang atau kerjasama enterprise, kami bisa mendiskusikan skema pembayaran bulanan (retainer) atau termin yang disesuaikan dengan siklus fiskal perusahaan Anda. Fleksibilitas ini adalah bagian dari komitmen kami sebagai mitra strategis bisnis Anda.",
+    "tags": [
+      "cicilan",
+      "pembayaran fleksibel",
+      "retainer",
+      "opsi bayar",
+      "kelonggaran"
+    ]
+  },
+  {
+    "id": "C2_005",
+    "category": "Pricing & Commercial",
+    "sub_category": "Payment Terms",
+    "question": "Metode pembayaran apa saja yang diterima CodeCraft?",
+    "answer": "Kami menerima pembayaran melalui transfer bank ke rekening perusahaan resmi (PT) CodeCraft Indonesia. Untuk klien internasional, kami juga mengakomodasi pembayaran melalui transfer valas (USD/SGD) atau platform pembayaran global yang telah disepakati dalam kontrak.",
+    "tags": [
+      "metode transfer",
+      "rekening bank",
+      "cara transfer",
+      "opsi pembayaran",
+      "payment channel"
+    ]
+  },
+  {
+    "id": "C2_006",
+    "category": "Pricing & Commercial",
+    "sub_category": "Payment Terms",
+    "question": "Apakah ada late payment penalty atau denda keterlambatan?",
+    "answer": "Ya, klausul ini ada dalam kontrak standar kami untuk menjaga profesionalisme dan kelancaran operasional tim. Namun, kami selalu mengutamakan komunikasi. Jika ada kendala administratif di sisi Anda, komunikasikanlah lebih awal agar kita bisa mencari solusi win-win tanpa perlu menerapkan denda.",
+    "tags": [
+      "denda",
+      "telat bayar",
+      "penalty",
+      "sanksi keterlambatan",
+      "kebijakan pembayaran"
+    ]
+  },
+  {
+    "id": "C2_007",
+    "category": "Pricing & Commercial",
+    "sub_category": "Payment Terms",
+    "question": "Bagaimana refund policy jika project dibatalkan di tengah jalan?",
+    "answer": "Kebijakan pembatalan diatur secara adil dalam kontrak. Jika proyek dibatalkan, pembayaran untuk milestone yang SUDAH selesai dan disetujui tidak dapat dikembalikan. Namun, untuk pekerjaan yang belum dilakukan, kami tidak akan menagihnya. Kami menjunjung tinggi integritas dalam setiap transaksi.",
+    "tags": [
+      "refund",
+      "pembatalan",
+      "uang kembali",
+      "kebijakan batal",
+      "cancellation policy"
+    ]
+  },
+  {
+    "id": "C2_008",
+    "category": "Pricing & Commercial",
+    "sub_category": "Payment Terms",
+    "question": "Apakah perlu deposit untuk konsultasi awal atau gratis?",
+    "answer": "Konsultasi awal atau 'Discovery Call' dengan tim CodeCraft 100% GRATIS. Kami ingin memahami visi Anda terlebih dahulu tanpa hambatan biaya. Biaya baru akan timbul setelah kita menyepakati Scope of Work (SOW) dan menandatangani kontrak kerjasama.",
+    "tags": [
+      "biaya konsultasi",
+      "konsultasi gratis",
+      "free consultation",
+      "bayar dimuka",
+      "deposit"
+    ]
+  },
+  {
+    "id": "C3_001",
+    "category": "Pricing & Commercial",
+    "sub_category": "Cost Breakdown",
+    "question": "Apakah ada biaya tersembunyi atau hidden cost dalam project?",
+    "answer": "Tidak ada. Transparansi adalah nilai inti CodeCraft. Semua biaya proyek akan tertera jelas di dalam Quotation atau Proposal yang Anda setujui di awal. Biaya tambahan hanya akan muncul jika Anda meminta penambahan fitur atau perubahan scope di tengah jalan (Change Request), yang juga akan kami informasikan biayanya di muka.",
+    "tags": [
+      "biaya tersembunyi",
+      "hidden fee",
+      "transparansi",
+      "kejujuran harga",
+      "biaya tak terduga"
+    ]
+  },
+  {
+    "id": "C3_002",
+    "category": "Pricing & Commercial",
+    "sub_category": "Cost Breakdown",
+    "question": "Apakah biaya hosting dan server sudah termasuk dalam quotation?",
+    "answer": "Biasanya biaya jasa development dipisahkan dari biaya sewa server/cloud (seperti AWS, Google Cloud), karena biaya server adalah pengeluaran operasional (OPEX) bulanan yang menjadi milik Anda. Namun, kami akan membantu mengestimasi biaya server tersebut dan membantu proses setup-nya agar Anda tidak pusing.",
+    "tags": [
+      "biaya server",
+      "hosting",
+      "cloud cost",
+      "termasuk hosting",
+      "infrastruktur"
+    ]
+  },
+  {
+    "id": "C3_003",
+    "category": "Pricing & Commercial",
+    "sub_category": "Cost Breakdown",
+    "question": "Apakah biaya third-party services seperti API dan plugin termasuk?",
+    "answer": "Biaya lisensi pihak ketiga (seperti API Google Maps, SMS Gateway, atau API AI seperti OpenAI) biasanya dibebankan langsung ke klien (direct billing) agar Anda memegang kendali penuh atas akun tersebut. Kami akan memberikan daftar lengkap estimasi biaya pihak ketiga ini sebelum proyek dimulai.",
+    "tags": [
+      "biaya api",
+      "biaya plugin",
+      "lisensi",
+      "3rd party cost",
+      "langganan tool"
+    ]
+  },
+  {
+    "id": "C3_004",
+    "category": "Pricing & Commercial",
+    "sub_category": "Cost Breakdown",
+    "question": "Berapa biaya untuk maintenance dan support bulanan?",
+    "answer": "Kami menawarkan paket Maintenance & Support yang fleksibel, biasanya berkisar antara 10-20% dari nilai proyek per tahun, atau sistem retainer bulanan. Paket ini mencakup monitoring server, bug fixing, update keamanan, hingga optimasi performa rutin untuk memastikan aplikasi Anda selalu berjalan prima.",
+    "tags": [
+      "biaya maintenance",
+      "support fee",
+      "perawatan aplikasi",
+      "biaya bulanan",
+      "after sales"
+    ]
+  },
+  {
+    "id": "C3_005",
+    "category": "Pricing & Commercial",
+    "sub_category": "Cost Breakdown",
+    "question": "Apakah ada biaya tambahan untuk change request atau perubahan scope?",
+    "answer": "Ya, jika perubahan tersebut berada di luar Scope of Work (SOW) yang disepakati awal. Kami menggunakan sistem 'Change Request' (CR) yang terdokumentasi. Setiap permintaan fitur baru akan kami kaji dampaknya terhadap waktu dan biaya, lalu kami ajukan penawarannya untuk Anda setujui sebelum dikerjakan.",
+    "tags": [
+      "biaya tambahan",
+      "change request",
+      "perubahan fitur",
+      "tambah scope",
+      "biaya revisi"
+    ]
+  },
+  {
+    "id": "C3_006",
+    "category": "Pricing & Commercial",
+    "sub_category": "Cost Breakdown",
+    "question": "Bagaimana sistem billing untuk dedicated team model?",
+    "answer": "Untuk model Dedicated Team, kami menggunakan sistem billing bulanan (monthly retainer) berdasarkan jumlah dan level engineer yang Anda 'sewa'. Model ini sangat efisien untuk proyek jangka panjang karena Anda mendapatkan fleksibilitas tim engineering tanpa repot mengurus HR dan payroll.",
+    "tags": [
+      "dedicated team",
+      "sewa tim",
+      "billing bulanan",
+      "resource hiring",
+      "man month"
+    ]
+  },
+  {
+    "id": "C3_007",
+    "category": "Pricing & Commercial",
+    "sub_category": "Cost Breakdown",
+    "question": "Apakah ada discount untuk long-term contract atau project besar?",
+    "answer": "Kami sangat menghargai kemitraan jangka panjang. Untuk kontrak maintenance tahunan atau proyek pengembangan skala besar (multi-year), kami memiliki skema harga khusus atau 'volume discount' yang bisa kita negosiasikan untuk memberikan value terbaik bagi investasi Anda.",
+    "tags": [
+      "diskon kontrak",
+      "potongan harga",
+      "long term",
+      "kemitraan",
+      "special price"
+    ]
+  },
+  {
+    "id": "C3_008",
+    "category": "Pricing & Commercial",
+    "sub_category": "Cost Breakdown",
+    "question": "Bagaimana perbandingan harga CodeCraft dengan kompetitor lain?",
+    "answer": "Kami memposisikan diri di segmen 'Mid-to-High' quality. Harga kami mungkin bukan yang termurah di pasar freelancer, tetapi sangat kompetitif dibandingkan software house enterprise besar. Value yang Anda dapatkan adalah jaminan kualitas kode, keamanan, dan keahlian spesifik di bidang AI yang jarang dimiliki kompetitor di level harga yang sama.",
+    "tags": [
+      "komparasi harga",
+      "banding harga",
+      "posisi pasar",
+      "value for money",
+      "keunggulan harga"
+    ]
+  }
+]

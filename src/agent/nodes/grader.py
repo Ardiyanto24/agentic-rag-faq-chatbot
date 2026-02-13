@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import time
+from typing import List
 
 from src.agent.state import AgentState
 from src.llm.groq_client import GroqClient
@@ -20,6 +21,12 @@ class GraderNode:
 
     def __call__(self, state: AgentState) -> AgentState:
         t0 = time.perf_counter()
+
+        if not (state.reranked_docs or []):
+            state.hallucination_grade = "NO"
+            state.metrics["node_d_grader_sec"] = time.perf_counter() - t0
+            state.metrics["node_d_grader_note"] = "no_reranked_docs"
+            return state
 
         context = build_context(state.reranked_docs)
 

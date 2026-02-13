@@ -1,0 +1,338 @@
+[
+  {
+    "id": "D1_001",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Berapa lama waktu yang dibutuhkan untuk develop aplikasi mobile sederhana?",
+    "answer": "Untuk aplikasi mobile dengan kompleksitas rendah (fitur standar seperti login, list view, dan profil), estimasi waktu pengembangan kami berkisar antara 2 hingga 3 bulan. Durasi ini mencakup fase UI/UX design, development, hingga testing awal untuk memastikan aplikasi berjalan mulus sebelum diluncurkan [cite: 8-11].",
+    "tags": [
+      "lama pembuatan aplikasi",
+      "waktu development",
+      "durasi proyek",
+      "aplikasi sederhana",
+      "timeline mobile"
+    ]
+  },
+  {
+    "id": "D1_002",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Berapa lama waktu untuk develop aplikasi mobile yang kompleks?",
+    "answer": "Aplikasi mobile yang kompleks, terutama yang melibatkan integrasi fitur AI/Machine Learning atau sistem backend yang rumit, biasanya memakan waktu 4 hingga 6 bulan atau lebih. [cite_start]Kami berfokus pada kualitas 'Precision' di setiap baris kode, sehingga waktu ini diperlukan untuk memastikan keamanan, skalabilitas, dan performa tinggi [cite: 2, 8-11, 23-25].",
+    "tags": [
+      "aplikasi kompleks",
+      "proyek besar",
+      "durasi development",
+      "super app",
+      "estimasi waktu"
+    ]
+  },
+  {
+    "id": "D1_003",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Berapa lama waktu develop web application?",
+    "answer": "Pengembangan Web Application di CodeCraft bervariasi tergantung skalanya. [cite_start]Untuk website profil atau landing page, bisa selesai dalam 4-6 minggu, sedangkan untuk Enterprise Web Applications atau platform E-commerce yang custom, timeline-nya berkisar antara 3 sampai 5 bulan untuk memastikan sistem yang robust dan aman [cite: 12-15].",
+    "tags": [
+      "lama bikin web",
+      "durasi website",
+      "web app timeline",
+      "waktu pengerjaan",
+      "web development"
+    ]
+  },
+  {
+    "id": "D1_004",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Berapa lama timeline untuk AI solution implementation?",
+    "answer": "Implementasi solusi AI memiliki timeline unik. Untuk integrasi API siap pakai (seperti OpenAI/Gemini), bisa secepat 4-8 minggu. [cite_start]Namun, untuk 'Custom AI/ML Model Development' yang membutuhkan pengumpulan data dan training model khusus, prosesnya bisa memakan waktu 3 hingga 6 bulan tergantung pada ketersediaan dan kebersihan data Anda [cite: 23-27, 40-42].",
+    "tags": [
+      "timeline ai",
+      "proyek machine learning",
+      "lama training model",
+      "implementasi ai",
+      "durasi ml"
+    ]
+  },
+  {
+    "id": "D1_005",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Berapa lama proses UI/UX design saja?",
+    "answer": "Proses UI/UX Design kami yang mencakup riset pengguna, wireframing, hingga High-fidelity UI biasanya memakan waktu 3 hingga 6 minggu. [cite_start]Kami tidak hanya menggambar, tapi melakukan 'User research & persona development' untuk memastikan desain tersebut benar-benar memecahkan masalah pengguna Anda [cite: 16-22].",
+    "tags": [
+      "lama desain",
+      "waktu ui ux",
+      "durasi desain",
+      "timeline design",
+      "proses kreatif"
+    ]
+  },
+  {
+    "id": "D1_006",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Berapa lama dari konsultasi awal sampai project kickoff?",
+    "answer": "Kami bergerak cepat. Dari konsultasi awal (Discovery Call), biasanya dibutuhkan waktu 1-2 minggu untuk menyusun proposal teknis, menyepakati kontrak, dan menyiapkan tim (resource allocation). Setelah administrasi selesai, kami langsung melakukan Project Kickoff meeting untuk memulai pekerjaan.",
+    "tags": [
+      "waktu mulai",
+      "persiapan proyek",
+      "kickoff",
+      "start project",
+      "administrasi"
+    ]
+  },
+  {
+    "id": "D1_007",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Apakah CodeCraft bisa handle urgent atau rush project?",
+    "answer": "Kami memahami dinamika bisnis yang cepat. Untuk kebutuhan mendesak, kami memiliki opsi 'Fast-track Development' dengan alokasi tim yang lebih besar atau dedicated. [cite_start]Namun, kami akan tetap melakukan assessment risiko untuk memastikan percepatan timeline tidak mengorbankan kualitas dan kestabilan sistem akhir[cite: 2, 6].",
+    "tags": [
+      "proyek kilat",
+      "deadline ketat",
+      "rush project",
+      "butuh cepat",
+      "urgent"
+    ]
+  },
+  {
+    "id": "D1_008",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Apa yang terjadi jika project mengalami delay?",
+    "answer": "Transparansi adalah kunci. Jika ada potensi delay (misalnya karena kompleksitas teknis yang tidak terduga), Project Manager kami akan menginformasikannya jauh hari beserta rencana mitigasinya. [cite_start]Kami berkomitmen untuk mencari solusi, entah itu penambahan resource atau penyesuaian strategi fase rilis, agar target bisnis Anda tetap tercapai[cite: 6, 74].",
+    "tags": [
+      "keterlambatan",
+      "proyek molor",
+      "mitigasi delay",
+      "manajemen risiko",
+      "solusi telat"
+    ]
+  },
+  {
+    "id": "D1_009",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Bagaimana jika ada perubahan scope yang mempengaruhi timeline?",
+    "answer": "Perubahan adalah hal wajar dalam inovasi. Jika ada perubahan scope (Change Request), kami akan melakukan analisis dampaknya terhadap timeline dan biaya. Kami akan menyajikan opsi revisi timeline kepada Anda untuk disepakati bersama sebelum perubahan tersebut dieksekusi, menjaga agar proyek tetap terkendali.",
+    "tags": [
+      "perubahan scope",
+      "tambah fitur",
+      "revisi timeline",
+      "change request",
+      "dampak perubahan"
+    ]
+  },
+  {
+    "id": "D1_010",
+    "category": "Timeline & Project Management",
+    "sub_category": "Timeline Estimations",
+    "question": "Berapa lama typical timeline untuk MVP development?",
+    "answer": "Untuk MVP (Minimum Viable Product), strategi kami adalah kecepatan. Kami menargetkan durasi 2 hingga 3 bulan untuk merilis versi pertama produk Anda ke pasar. [cite_start]Fokusnya adalah pada fitur inti yang paling bernilai bagi user, memungkinkan Anda mendapatkan feedback pasar secepat mungkin[cite: 56].",
+    "tags": [
+      "waktu mvp",
+      "rilis cepat",
+      "timeline startup",
+      "produk awal",
+      "minimum viable product"
+    ]
+  },
+  {
+    "id": "D2_001",
+    "category": "Timeline & Project Management",
+    "sub_category": "Development Process",
+    "question": "Bagaimana proses development di CodeCraft dari awal sampai akhir?",
+    "answer": "Alur kerja kami dimulai dari Discovery & Requirement Gathering, dilanjutkan dengan UI/UX Design, kemudian masuk ke fase Development (Coding), Testing (QA & UAT), dan diakhiri dengan Deployment & Launch. [cite_start]Setelah rilis, kami juga menyediakan layanan maintenance untuk memastikan aplikasi terus berkembang [cite: 8-11, 16-22, 53].",
+    "tags": [
+      "alur kerja",
+      "proses pembuatan",
+      "tahapan proyek",
+      "workflow",
+      "siklus development"
+    ]
+  },
+  {
+    "id": "D2_002",
+    "category": "Timeline & Project Management",
+    "sub_category": "Development Process",
+    "question": "Methodology apa yang digunakan CodeCraft (Agile, Scrum, atau Waterfall)?",
+    "answer": "Kami utamanya menggunakan metodologi Agile Scrum. [cite_start]Pendekatan ini memungkinkan kami untuk bekerja dalam iterasi pendek (sprint), memberikan fleksibilitas terhadap perubahan, dan memastikan Anda bisa melihat progress produk secara berkala, bukan hanya di akhir proyek saja[cite: 56].",
+    "tags": [
+      "agile",
+      "scrum",
+      "metode kerja",
+      "waterfall",
+      "cara kerja"
+    ]
+  },
+  {
+    "id": "D2_003",
+    "category": "Timeline & Project Management",
+    "sub_category": "Development Process",
+    "question": "Apa itu sprint dalam Agile dan berapa lama durasinya?",
+    "answer": "Sprint adalah siklus kerja pendek di mana tim kami fokus menyelesaikan sejumlah fitur tertentu. Di CodeCraft, durasi satu sprint biasanya adalah 2 minggu. Di akhir setiap sprint, kami akan mendemokan fitur yang sudah jadi kepada Anda, sehingga feedback bisa langsung diberikan dan diterapkan.",
+    "tags": [
+      "sprint",
+      "durasi sprint",
+      "siklus kerja",
+      "demo",
+      "iterasi"
+    ]
+  },
+  {
+    "id": "D2_004",
+    "category": "Timeline & Project Management",
+    "sub_category": "Development Process",
+    "question": "Seberapa sering ada update progress project untuk klien?",
+    "answer": "Komunikasi adalah prioritas kami. Anda akan mendapatkan update mingguan (Weekly Report) dari Project Manager kami. [cite_start]Selain itu, kami mengadakan 'Sprint Review' setiap 2 minggu sekali untuk mendemokan hasil kerja nyata, memastikan transparansi penuh atas apa yang sedang kami kerjakan[cite: 74].",
+    "tags": [
+      "update progres",
+      "laporan mingguan",
+      "meeting rutin",
+      "status proyek",
+      "komunikasi"
+    ]
+  },
+  {
+    "id": "D2_005",
+    "category": "Timeline & Project Management",
+    "sub_category": "Development Process",
+    "question": "Apakah klien bisa terlibat atau ikut dalam development process?",
+    "answer": "Sangat bisa, bahkan kami mendorongnya. Keterlibatan Anda sebagai Product Owner sangat krusial, terutama saat memberikan feedback di fase UI/UX dan Sprint Review. [cite_start]Kolaborasi yang erat antara visi bisnis Anda dan keahlian teknis kami adalah resep utama kesuksesan produk[cite: 6].",
+    "tags": [
+      "kolaborasi",
+      "keterlibatan klien",
+      "peran klien",
+      "kerjasama",
+      "feedback"
+    ]
+  },
+  {
+    "id": "D2_006",
+    "category": "Timeline & Project Management",
+    "sub_category": "Development Process",
+    "question": "Bagaimana change request atau perubahan requirement di-handle?",
+    "answer": "Kami menangani perubahan secara profesional melalui prosedur 'Change Request' (CR). Setiap permintaan perubahan akan kami kaji dampaknya terhadap biaya dan waktu, lalu dituangkan dalam dokumen addendum. Ini melindungi kedua belah pihak dan menjaga agar proyek tetap terorganisir meski ada dinamika kebutuhan.",
+    "tags": [
+      "permintaan perubahan",
+      "ganti fitur",
+      "prosedur cr",
+      "change management",
+      "revisi scope"
+    ]
+  },
+  {
+    "id": "D2_007",
+    "category": "Timeline & Project Management",
+    "sub_category": "Development Process",
+    "question": "Apa itu UAT (User Acceptance Testing) dan bagaimana prosesnya?",
+    "answer": "UAT adalah fase final sebelum peluncuran di mana Anda mencoba aplikasi secara langsung untuk memastikan semuanya sesuai harapan. Kami akan menyediakan lingkungan testing khusus (staging) dan skenario pengujian. [cite_start]Tim QA kami akan mendampingi Anda untuk mencatat dan segera memperbaiki jika masih ada ketidaksesuaian[cite: 74].",
+    "tags": [
+      "uat",
+      "tes user",
+      "pengujian akhir",
+      "acceptance test",
+      "fase testing"
+    ]
+  },
+  {
+    "id": "D2_008",
+    "category": "Timeline & Project Management",
+    "sub_category": "Development Process",
+    "question": "Berapa lama fase testing biasanya dalam development cycle?",
+    "answer": "Kualitas tidak bisa ditawar. [cite_start]Fase QA (Quality Assurance) internal kami berjalan paralel dengan development, namun kami mengalokasikan waktu khusus sekitar 2-3 minggu di akhir proyek untuk UAT dan regression testing menyeluruh guna memastikan aplikasi bebas bug kritis sebelum dirilis ke publik[cite: 74].",
+    "tags": [
+      "lama testing",
+      "qa process",
+      "uji kualitas",
+      "bug fixing",
+      "durasi qa"
+    ]
+  },
+  {
+    "id": "D3_001",
+    "category": "Timeline & Project Management",
+    "sub_category": "Project Management",
+    "question": "Siapa yang akan menjadi project manager untuk project saya?",
+    "answer": "Anda akan didampingi oleh salah satu dari 7+ Project Manager berpengalaman kami. Mereka bukan hanya admin, tapi penghubung strategis yang memahami teknis dan bisnis. [cite_start]PM ini akan menjadi 'single point of contact' Anda, memastikan komunikasi lancar dan proyek tetap pada jalurnya[cite: 74].",
+    "tags": [
+      "pm",
+      "siapa pm saya",
+      "project manager",
+      "kontak utama",
+      "penanggung jawab"
+    ]
+  },
+  {
+    "id": "D3_002",
+    "category": "Timeline & Project Management",
+    "sub_category": "Project Management",
+    "question": "Tools apa yang digunakan CodeCraft untuk project management?",
+    "answer": "Kami menggunakan tools standar industri modern untuk transparansi maksimal. Untuk manajemen tugas (task management) kami menggunakan Jira atau Trello, untuk komunikasi harian menggunakan Slack atau Discord, dan dokumentasi proyek tersimpan rapi di Confluence atau Notion. [cite_start]Anda akan diberikan akses ke tools ini untuk memantau progress secara real-time [cite: 58-59].",
+    "tags": [
+      "tools manajemen",
+      "aplikasi project",
+      "jira trello",
+      "software pm",
+      "alat kerja"
+    ]
+  },
+  {
+    "id": "D3_003",
+    "category": "Timeline & Project Management",
+    "sub_category": "Project Management",
+    "question": "Bagaimana sistem komunikasi antara tim CodeCraft dan klien?",
+    "answer": "Kami membuat saluran komunikasi khusus (biasanya grup chat di WhatsApp/Slack) untuk diskusi cepat sehari-hari. Untuk hal-hal strategis dan update resmi, kami menggunakan email dan scheduled meeting. Tujuannya adalah responsivitas tinggi namun tetap menjaga dokumentasi yang rapi.",
+    "tags": [
+      "cara komunikasi",
+      "grup chat",
+      "koordinasi",
+      "media komunikasi",
+      "respon tim"
+    ]
+  },
+  {
+    "id": "D3_004",
+    "category": "Timeline & Project Management",
+    "sub_category": "Project Management",
+    "question": "Apakah ada regular meeting atau daily standup?",
+    "answer": "Secara internal, tim kami melakukan daily standup setiap pagi. Untuk Anda sebagai klien, kami menjadwalkan 'Weekly Sync Meeting' untuk update progress mingguan. [cite_start]Namun, jika diperlukan (misalnya saat fase kritis), kami sangat terbuka untuk meningkatkan frekuensi meeting sesuai kebutuhan proyek[cite: 56].",
+    "tags": [
+      "jadwal meeting",
+      "rapat rutin",
+      "standup meeting",
+      "frekuensi rapat",
+      "sync update"
+    ]
+  },
+  {
+    "id": "D3_005",
+    "category": "Timeline & Project Management",
+    "sub_category": "Project Management",
+    "question": "Bagaimana cara tracking progress dan milestone project?",
+    "answer": "Anda akan memiliki akses ke dashboard progress kami. Kami memecah proyek menjadi milestone yang jelas (misal: Milestone 1: Desain, Milestone 2: Backend, dll). Setiap milestone memiliki deliverable (hasil kerja) nyata yang harus Anda setujui (sign-off) sebelum kami lanjut ke tahap berikutnya, memastikan semua on-track.",
+    "tags": [
+      "pantau progres",
+      "cek milestone",
+      "tracking",
+      "status pengerjaan",
+      "monitoring"
+    ]
+  },
+  {
+    "id": "D3_006",
+    "category": "Timeline & Project Management",
+    "sub_category": "Project Management",
+    "question": "Apa yang terjadi jika ada blocker atau technical issue?",
+    "answer": "Tim kami dilatih untuk memecahkan masalah. Jika ada blocker teknis, kami akan segera mengeskalasinya ke Lead Engineer atau CTO jika perlu. Kami akan transparan memberitahu Anda tentang isunya, dampaknya, dan opsi solusi teknis yang kami tawarkan, sehingga keputusan bisa diambil dengan cepat tanpa menunda proyek terlalu lama.",
+    "tags": [
+      "masalah teknis",
+      "kendala proyek",
+      "solusi error",
+      "penanganan masalah",
+      "blocker"
+    ]
+  }
+]

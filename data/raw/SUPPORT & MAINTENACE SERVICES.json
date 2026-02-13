@@ -1,0 +1,254 @@
+[
+  {
+    "id": "F1_001",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Maintenance Services",
+    "question": "Layanan maintenance apa saja yang ditawarkan CodeCraft?",
+    "answer": "Di CodeCraft Indonesia, layanan maintenance kami dirancang holistik untuk memastikan keberlanjutan produk digital Anda. Kami mencakup 'App Maintenance & Continuous Improvement' [cite: 11] [cite_start]untuk menjaga stabilitas aplikasi, 'Infrastructure Automation' dan 'Monitoring' [cite: 51, 53] untuk performa server cloud (AWS/GCP/Azure), serta pembaruan keamanan rutin. Tim kami tidak hanya memperbaiki bug, tetapi juga melakukan optimasi performa agar aplikasi tetap relevan dengan teknologi terbaru.",
+    "tags": [
+      "services",
+      "cakupan maintenance",
+      "monitoring",
+      "app improvement",
+      "server maintenance"
+    ]
+  },
+  {
+    "id": "F1_002",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Maintenance Services",
+    "question": "Apa perbedaan antara maintenance package basic vs premium?",
+    "answer": "Sebagai mitra teknologi jangka panjang, kami membagi layanan berdasarkan kebutuhan skala bisnis. Paket Basic berfokus pada 'health check' esensial: monitoring server, perbaikan bug kritis, dan keamanan standar. [cite_start]Paket Premium kami tawarkan untuk enterprise yang membutuhkan 'High-touch service', mencakup prioritas SLA (Service Level Agreement) yang lebih cepat, 'Cloud cost optimization' [cite: 53][cite_start], konsultasi strategi roadmap bulanan, hingga 'Mobile app modernization' [cite: 11] proaktif untuk fitur-fitur baru.",
+    "tags": [
+      "paket maintenance",
+      "tiering layanan",
+      "basic vs premium",
+      "SLA differences",
+      "layanan enterprise"
+    ]
+  },
+  {
+    "id": "F1_003",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Maintenance Services",
+    "question": "Berapa biaya maintenance per bulan untuk aplikasi?",
+    "answer": "Biaya maintenance di CodeCraft sangat fleksibel dan biasanya dihitung berdasarkan persentase dari total biaya pengembangan (umumnya 15-20% per tahun) atau model retainer bulanan sesuai kompleksitas sistem. [cite_start]Mengingat kami menangani klien dari startup hingga enterprise [cite: 5][cite_start], kami akan melakukan audit teknis terlebih dahulu untuk memberikan penawaran yang 'cost-effective' namun tetap menjamin kualitas 'precision' [cite: 2] sesuai standar kami.",
+    "tags": [
+      "biaya maintenance",
+      "pricing",
+      "retainer fee",
+      "harga support",
+      "budgeting"
+    ]
+  },
+  {
+    "id": "F1_004",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Maintenance Services",
+    "question": "Apakah maintenance wajib atau bisa optional?",
+    "answer": "Secara teknis maintenance bersifat optional, namun sebagai CTO saya sangat menyarankan untuk tidak melewatinya. Ekosistem digital berubah sangat cepat—mulai dari update OS iOS/Android hingga patch keamanan server. Tanpa maintenance, aplikasi Anda berisiko mengalami 'technical debt', downtime, atau celah keamanan. [cite_start]Layanan kami memastikan investasi digital Anda tetap berumur panjang dan terus memberikan 'pengalaman pengguna yang luar biasa'[cite: 6].",
+    "tags": [
+      "kewajiban maintenance",
+      "optional support",
+      "risiko tanpa maintenance",
+      "technical advisory",
+      "saran CTO"
+    ]
+  },
+  {
+    "id": "F1_005",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Maintenance Services",
+    "question": "Apa saja yang termasuk dalam layanan maintenance?",
+    "answer": "Layanan kami mencakup Technical Support (bug fixing & troubleshooting), Server & Infrastructure Management (termasuk 'Cloud migration' & automation [cite: 51]), Security Monitoring, serta OS Updates (menjamin kompatibilitas dengan iOS/Android terbaru). Kami juga menyertakan laporan performa bulanan agar Anda bisa melihat kesehatan aplikasi secara transparan.",
+    "tags": [
+      "scope of work",
+      "detail layanan",
+      "security updates",
+      "bug fixing",
+      "cloud management"
+    ]
+  },
+  {
+    "id": "F1_006",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Maintenance Services",
+    "question": "Bagaimana jika saya tidak mengambil maintenance package?",
+    "answer": "Jika Anda memilih untuk tidak mengambil paket maintenance, CodeCraft tetap menyerahkan kepemilikan kode sepenuhnya kepada Anda. Namun, segala bentuk perbaikan bug, update server, atau penyesuaian sistem di masa depan akan dikenakan biaya 'On-Demand' (ad-hoc) yang rate-nya biasanya lebih tinggi dibandingkan kontrak retainer. Tanggung jawab monitoring dan uptime server juga akan beralih sepenuhnya ke tim internal Anda.",
+    "tags": [
+      "tanpa kontrak",
+      "ad-hoc support",
+      "on-demand service",
+      "risiko operasional",
+      "lepas kontrak"
+    ]
+  },
+  {
+    "id": "F2_001",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Warranty & Support",
+    "question": "Berapa lama warranty period setelah aplikasi launch?",
+    "answer": "CodeCraft Indonesia memberikan standar masa garansi (warranty period) selama 3 bulan setelah fase 'Handover' atau peluncuran aplikasi. [cite_start]Selama periode ini, tim engineer kami [cite: 6] akan memonitor stabilitas sistem dan memperbaiki bug yang muncul dari lingkup pengerjaan awal tanpa biaya tambahan, untuk memastikan produk benar-benar matang saat digunakan end-user.",
+    "tags": [
+      "masa garansi",
+      "warranty period",
+      "durasi support gratis",
+      "post-launch guarantee",
+      "jaminan kualitas"
+    ]
+  },
+  {
+    "id": "F2_002",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Warranty & Support",
+    "question": "Apa saja yang di-cover dalam warranty period?",
+    "answer": "Garansi kami mencakup perbaikan 'Bugs & Errors' yang berasal dari kode yang kami tulis, ketidaksesuaian fungsi dengan dokumen spesifikasi (FSD), dan masalah stabilitas performa. [cite_start]Namun, garansi tidak mencakup penambahan fitur baru, perubahan desain major[cite: 16], atau error yang disebabkan oleh pihak ketiga (seperti perubahan API eksternal) setelah tanggal peluncuran.",
+    "tags": [
+      "cakupan garansi",
+      "warranty coverage",
+      "bug fixing scope",
+      "syarat dan ketentuan",
+      "support policy"
+    ]
+  },
+  {
+    "id": "F2_003",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Warranty & Support",
+    "question": "Apakah bug fixing gratis setelah launch?",
+    "answer": "Ya, bug fixing adalah 100% gratis selama masa Warranty Period (3 bulan pertama). Setelah masa garansi habis, perbaikan bug akan masuk ke dalam skema Maintenance Contract atau dibebankan secara per-kasus (man-hour basis). [cite_start]Fokus kami adalah memberikan solusi 'berkualitas tinggi'[cite: 4], jadi kami bertanggung jawab penuh atas kode yang kami deliver.",
+    "tags": [
+      "biaya bug fix",
+      "free support",
+      "kebijakan perbaikan",
+      "post-launch cost",
+      "jaminan error"
+    ]
+  },
+  {
+    "id": "F2_004",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Warranty & Support",
+    "question": "Berapa lama response time untuk support ticket?",
+    "answer": "Response time kami bergantung pada tingkat urgensi (severity level) masalah. Untuk isu 'Critical' (sistem down/transaksi gagal), kami menargetkan respons dalam waktu kurang dari 2-4 jam. Untuk isu 'Major' dan 'Minor', respons diberikan dalam 1x24 jam kerja. [cite_start]Dengan dukungan 50+ tim profesional[cite: 6], kami berkomitmen untuk responsif demi kelancaran bisnis Anda.",
+    "tags": [
+      "response time",
+      "kecepatan respon",
+      "handling time",
+      "support ticket",
+      "customer service"
+    ]
+  },
+  {
+    "id": "F2_005",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Warranty & Support",
+    "question": "Apakah ada SLA (Service Level Agreement) untuk support?",
+    "answer": "Tentu saja. [cite_start]Sebagai perusahaan yang melayani klien Enterprise[cite: 5], kami menerapkan SLA yang ketat dan transparan dalam setiap kontrak maintenance. Dokumen SLA ini mengatur jaminan uptime, waktu respons, dan waktu penyelesaian masalah (resolution time), memberikan Anda ketenangan pikiran bahwa infrastruktur digital Anda ditangani dengan standar profesional.",
+    "tags": [
+      "SLA",
+      "Service Level Agreement",
+      "jaminan layanan",
+      "kontrak support",
+      "standar operasional"
+    ]
+  },
+  {
+    "id": "F2_006",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Warranty & Support",
+    "question": "Apakah tersedia emergency support 24/7?",
+    "answer": "Untuk paket Enterprise Maintenance atau klien dengan infrastruktur kritikal (seperti Fintech atau Healthcare [cite: 80]), kami menyediakan opsi Emergency Support 24/7. [cite_start]Tim DevOps kami [cite: 73] akan siap sedia (on-call) untuk menangani insiden mendesak di luar jam kerja guna meminimalisir dampak bisnis.",
+    "tags": [
+      "support 24 jam",
+      "emergency contact",
+      "layanan darurat",
+      "on-call support",
+      "critical handling"
+    ]
+  },
+  {
+    "id": "F3_001",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Updates & Enhancements",
+    "question": "Bagaimana proses update aplikasi setelah launch?",
+    "answer": "Kami menggunakan metodologi DevOps modern dengan 'CI/CD pipeline setup' [cite: 52] untuk memastikan proses update berjalan mulus. [cite_start]Setiap pembaruan akan melalui tahap coding, testing di environment staging, QA check oleh tim 'Project Managers & QA'[cite: 74], baru kemudian di-deploy ke production. Ini meminimalisir risiko error saat update sampai ke tangan user.",
+    "tags": [
+      "proses update",
+      "deployment flow",
+      "CI/CD",
+      "staging production",
+      "alur rilis"
+    ]
+  },
+  {
+    "id": "F3_002",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Updates & Enhancements",
+    "question": "Apakah bisa menambah fitur baru setelah aplikasi launch?",
+    "answer": "Sangat bisa. CodeCraft menerapkan prinsip Agile, di mana software development adalah proses yang berkelanjutan. [cite_start]Kami mendukung 'Continuous Improvement' [cite: 11] untuk menambahkan fitur baru sesuai feedback pasar. Anda cukup mendiskusikannya dengan Project Manager kami, dan kami akan menyusun roadmap pengembangan fase selanjutnya (Phase 2, 3, dst).",
+    "tags": [
+      "penambahan fitur",
+      "feature request",
+      "pengembangan lanjut",
+      "continuous improvement",
+      "skalabilitas"
+    ]
+  },
+  {
+    "id": "F3_003",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Updates & Enhancements",
+    "question": "Berapa biaya untuk feature enhancement atau penambahan fitur?",
+    "answer": "Biaya penambahan fitur dihitung berdasarkan kompleksitas dan estimasi 'man-days' yang dibutuhkan tim (UI/UX, Frontend, Backend). Kami akan memberikan proposal terpisah (Change Request) dengan rincian biaya transparan. Jika Anda memiliki paket retainer jam kerja (bucket of hours), biaya ini bisa dideduksikan dari kuota jam tersebut.",
+    "tags": [
+      "biaya fitur baru",
+      "change request cost",
+      "estimasi harga",
+      "feature pricing",
+      "man-days calculation"
+    ]
+  },
+  {
+    "id": "F3_004",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Updates & Enhancements",
+    "question": "Apakah security update termasuk dalam maintenance package?",
+    "answer": "Ya, Security Update adalah prioritas utama dalam paket maintenance kami. Ini mencakup patching celah keamanan server, update library/framework yang kadaluarsa, dan perlindungan data user. [cite_start]Mengingat kami berpengalaman di industri sensitif seperti 'Fintech dan Healthcare'[cite: 80], kami sangat disiplin dalam menjaga standar keamanan aplikasi klien.",
+    "tags": [
+      "keamanan data",
+      "security patch",
+      "perlindungan aplikasi",
+      "cyber security",
+      "maintenance scope"
+    ]
+  },
+  {
+    "id": "F3_005",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Updates & Enhancements",
+    "question": "Bagaimana handle OS update untuk iOS dan Android?",
+    "answer": "Layanan 'Mobile App Maintenance' kami [cite: 11] secara spesifik mencakup pemantauan update OS tahunan (seperti iOS 17/18 atau Android 14/15). Kami akan melakukan tes kompatibilitas (compatibility testing) segera setelah versi beta OS rilis, dan melakukan penyesuaian kode agar aplikasi Anda tidak crash saat user mengupdate device mereka.",
+    "tags": [
+      "OS update",
+      "iOS Android compatibility",
+      "mobile maintenance",
+      "system upgrade",
+      "app stability"
+    ]
+  },
+  {
+    "id": "F3_006",
+    "category": "Support & Maintenance Services",
+    "sub_category": "Updates & Enhancements",
+    "question": "Apakah ada technology upgrade path untuk aplikasi lama?",
+    "answer": "Tentu, kami menyediakan layanan 'App Modernization & Optimization'[cite: 11]. Jika aplikasi lama Anda menggunakan teknologi usang, kami bisa membantu melakukan refactoring atau migrasi ke stack modern (seperti React Native, Flutter, atau Cloud-native architecture). [cite_start]Tim 'Digital Consulting' kami [cite: 55] akan melakukan audit teknis terlebih dahulu untuk merekomendasikan strategi upgrade yang paling efisien.",
+    "tags": [
+      "modernisasi aplikasi",
+      "tech refresh",
+      "legacy system",
+      "app modernization",
+      "refactoring"
+    ]
+  }
+]
