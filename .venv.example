@@ -1,0 +1,10 @@
+GROQ_API_KEY=your_key_here
+
+# Model names (Phase 1 belum kepakai semua, tapi kita siapin)
+GROQ_MODEL=llama3-8b-8192
+EMBEDDING_MODEL=intfloat/multilingual-e5-small
+
+# Paths
+DATA_RAW_DIR=data/raw
+CHROMA_DIR=vector_stores/chromadb
+BM25_DIR=vector_stores/bm25_indexes
